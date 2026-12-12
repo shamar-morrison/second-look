@@ -1,12 +1,12 @@
 import { formatValue } from "../../src/pipeline/format.ts";
 import type { FieldName, FieldResult, ReadResult, SampleInfo } from "../../src/pipeline/types.ts";
 import { MODEL_NAMES, chrome, esc, getJson, icon } from "./common.ts";
+import { renderRail as renderRailHtml, railCount } from "./rail-view.ts";
 
-chrome("reader");
+chrome();
 
 const LABELS: Record<FieldName, string> = { merchant: "Merchant", date: "Date", subtotal: "Subtotal", tax: "Tax", tip: "Tip", total: "Total" };
 const ORDER: FieldName[] = ["merchant", "date", "subtotal", "tax", "tip", "total"];
-const DIFFICULTY = { easy: 1, medium: 2, hard: 3 } as const;
 
 type LiveStatus = { left: number; cap: number } | null;
 const state = {
@@ -24,18 +24,10 @@ const rail = document.getElementById("rail")!;
 const workspace = document.getElementById("workspace")!;
 
 // ---------- rail ----------
+// The build already wrote the buttons into the page; this keeps them in step if it didn't.
 function renderRail() {
-  rail.innerHTML = state.samples
-    .map((s) => {
-      const level = DIFFICULTY[s.difficulty];
-      return `<button class="thumb" type="button" data-id="${s.id}" aria-pressed="${s.id === state.current}">
-        <img src="/${esc(s.image)}" alt="" loading="lazy" width="${s.widthPx}" height="${s.heightPx}" />
-        <span class="t">${esc(s.title)}</span>
-        <span class="difficulty"><span class="pips" aria-hidden="true">${[1, 2, 3].map((i) => `<i class="${i <= level ? "on" : ""}"></i>`).join("")}</span>${s.difficulty}</span>
-      </button>`;
-    })
-    .join("");
-  document.getElementById("rail-count")!.textContent = `${state.samples.length} samples`;
+  if (!rail.children.length) rail.innerHTML = renderRailHtml(state.samples, state.current);
+  document.getElementById("rail-count")!.textContent = railCount(state.samples);
 }
 rail.addEventListener("click", (e) => {
   const btn = (e.target as HTMLElement).closest<HTMLButtonElement>(".thumb");
