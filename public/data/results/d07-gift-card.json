@@ -1,0 +1,135 @@
+{
+  "id": "d07-gift-card",
+  "generatedAt": "2026-12-12T16:21:28.165Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Bramble & Birch Home",
+      "display": "Bramble & Birch Home",
+      "printed": null,
+      "second": "Bramble & Birch Home",
+      "box": {
+        "x_min": 0.2511,
+        "y_min": 0.1523,
+        "x_max": 0.7584,
+        "y_max": 0.189
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-11-27",
+      "display": "27 Nov 2026",
+      "printed": "11/27/2026",
+      "second": "2026-11-27",
+      "box": {
+        "x_min": 0.3736,
+        "y_min": 0.3064,
+        "x_max": 0.5352,
+        "y_max": 0.3302
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 44.5,
+      "display": "$44.50",
+      "printed": null,
+      "second": 44.5,
+      "box": {
+        "x_min": 0.7589,
+        "y_min": 0.5791,
+        "x_max": 0.8663,
+        "y_max": 0.6052
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 3.95,
+      "display": "$3.95",
+      "printed": null,
+      "second": 3.95,
+      "box": {
+        "x_min": 0.7774,
+        "y_min": 0.6256,
+        "x_max": 0.8669,
+        "y_max": 0.6523
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": 30,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "The second reader read $30.00; the page and the sums support the main reading."
+      ]
+    },
+    "total": {
+      "value": 48.45,
+      "display": "$48.45",
+      "printed": null,
+      "second": 48.45,
+      "box": {
+        "x_min": 0.7427,
+        "y_min": 0.6703,
+        "x_max": 0.8663,
+        "y_max": 0.7023
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Linen Napkins 4pk",
+      "amount": 18
+    },
+    {
+      "description": "Cedar Candle",
+      "amount": 14.5
+    },
+    {
+      "description": "Ceramic Mug",
+      "amount": 12
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $44.50 + tax $3.95 = $48.45."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 194.6,
+    "calls": 7,
+    "ms": 4959
+  }
+}

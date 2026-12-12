@@ -1,0 +1,82 @@
+{
+  "id": "d12-diner-photo",
+  "title": "Crumpled diner receipt, photographed at an angle",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "perspective tilt, creases, grain and a shadow",
+  "image": "samples/d12-diner-photo.jpg",
+  "widthPx": 922,
+  "heightPx": 802,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Sunny Side Diner",
+      "accept": [
+        "Sunny Side Diner"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.2676193005609409,
+          "y_min": 0.17118473956709787,
+          "x_max": 0.6437728782537961,
+          "y_max": 0.2727581984978959
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-09-12",
+      "printed": "09/12/2026 07:58",
+      "boxes": [
+        {
+          "x_min": 0.33818653297010576,
+          "y_min": 0.32773824106725374,
+          "x_max": 0.5888115806331344,
+          "y_max": 0.3938198327423628
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 22.75,
+      "boxes": [
+        {
+          "x_min": 0.7358745318431399,
+          "y_min": 0.6022800055525249,
+          "x_max": 0.8556633740340293,
+          "y_max": 0.6665495684616584
+        }
+      ]
+    },
+    "tax": {
+      "value": 1.71,
+      "boxes": [
+        {
+          "x_min": 0.7600408789909843,
+          "y_min": 0.6520498375642924,
+          "x_max": 0.8617495456124593,
+          "y_max": 0.7145362911081671
+        }
+      ]
+    },
+    "total": {
+      "value": 24.46,
+      "boxes": [
+        {
+          "x_min": 0.7324280976731968,
+          "y_min": 0.7025624415523691,
+          "x_max": 0.8686753808805586,
+          "y_max": 0.7759276126091023
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 22.75,
+    "itemCount": 4,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

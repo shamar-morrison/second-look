@@ -1,0 +1,82 @@
+{
+  "id": "d14-bookshop-stain",
+  "title": "Coffee stain over the total",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "a stain partly covers the total",
+  "image": "samples/d14-bookshop-stain.jpg",
+  "widthPx": 894,
+  "heightPx": 736,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Laurel Books & Tea",
+      "accept": [
+        "Laurel Books & Tea"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.26808292807081935,
+          "y_min": 0.16755095772121265,
+          "x_max": 0.7255976802817393,
+          "y_max": 0.23700647768766983
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-02-14",
+      "printed": "02/14/2026 16:30",
+      "boxes": [
+        {
+          "x_min": 0.3667489207564318,
+          "y_min": 0.3545963453209918,
+          "x_max": 0.6319014786073825,
+          "y_max": 0.39824427729067596
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 30.24,
+      "boxes": [
+        {
+          "x_min": 0.7597197462248322,
+          "y_min": 0.6531557829483695,
+          "x_max": 0.8732956581201062,
+          "y_max": 0.7106931935185972
+        }
+      ]
+    },
+    "tax": {
+      "value": 1.81,
+      "boxes": [
+        {
+          "x_min": 0.7793153084364514,
+          "y_min": 0.7083018759022588,
+          "x_max": 0.8740881593435402,
+          "y_max": 0.76544073353643
+        }
+      ]
+    },
+    "total": {
+      "value": 32.05,
+      "boxes": [
+        {
+          "x_min": 0.7477791122675476,
+          "y_min": 0.7634481347125509,
+          "x_max": 0.8749756951726789,
+          "y_max": 0.8278949571692426
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 30.24,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

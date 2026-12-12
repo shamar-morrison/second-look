@@ -1,0 +1,177 @@
+{
+  "id": "d03-grocery",
+  "generatedAt": "2026-12-12T16:21:28.146Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "RIVERSIDE FRESH FOODS",
+      "display": "RIVERSIDE FRESH FOODS",
+      "printed": null,
+      "second": "RIVERSIDE FRESH FOODS",
+      "box": {
+        "x_min": 0.2799,
+        "y_min": 0.106,
+        "x_max": 0.7678,
+        "y_max": 0.1464
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-07-19",
+      "display": "19 Jul 2026",
+      "printed": "2026-07-19",
+      "second": "2026-07-19",
+      "box": {
+        "x_min": 0.3989,
+        "y_min": 0.2056,
+        "x_max": 0.5483,
+        "y_max": 0.2226
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 69.95,
+      "display": "$69.95",
+      "printed": null,
+      "second": 69.95,
+      "box": {
+        "x_min": 0.731,
+        "y_min": 0.7081,
+        "x_max": 0.831,
+        "y_max": 0.7258
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 0.89,
+      "display": "$0.89",
+      "printed": null,
+      "second": 0.89,
+      "box": {
+        "x_min": 0.7466,
+        "y_min": 0.7379,
+        "x_max": 0.8299,
+        "y_max": 0.7548
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 70.84,
+      "display": "$70.84",
+      "printed": null,
+      "second": 70.84,
+      "box": {
+        "x_min": 0.7144,
+        "y_min": 0.7665,
+        "x_max": 0.827,
+        "y_max": 0.7871
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "APPLES GALA 3LB",
+      "amount": 4.47
+    },
+    {
+      "description": "BREAD MULTIGRAIN",
+      "amount": 3.29
+    },
+    {
+      "description": "OAT MILK 64OZ",
+      "amount": 4.19
+    },
+    {
+      "description": "YOGURT GREEK 32OZ",
+      "amount": 5.99
+    },
+    {
+      "description": "CARROTS 2LB",
+      "amount": 1.89
+    },
+    {
+      "description": "CHICKEN THIGHS",
+      "amount": 8.42
+    },
+    {
+      "description": "RICE JASMINE 5LB",
+      "amount": 7.49
+    },
+    {
+      "description": "3 x BLACK BEANS",
+      "amount": 2.97
+    },
+    {
+      "description": "COFFEE BEANS 12OZ",
+      "amount": 9.99
+    },
+    {
+      "description": "DISH SOAP T",
+      "amount": 3.79
+    },
+    {
+      "description": "PAPER TOWELS 6PK T",
+      "amount": 8.99
+    },
+    {
+      "description": "ONIONS YELLOW",
+      "amount": 2.18
+    },
+    {
+      "description": "4 x LEMONS",
+      "amount": 2
+    },
+    {
+      "description": "CEREAL OAT",
+      "amount": 4.29
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $69.95 + tax $0.89 = $70.84."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 250.1,
+    "calls": 7,
+    "ms": 12189
+  }
+}

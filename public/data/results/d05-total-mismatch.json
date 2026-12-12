@@ -1,0 +1,143 @@
+{
+  "id": "d05-total-mismatch",
+  "generatedAt": "2026-12-12T16:21:28.158Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Ironbark Hardware",
+      "display": "Ironbark Hardware",
+      "printed": null,
+      "second": "Ironbark Hardware",
+      "box": {
+        "x_min": 0.2913,
+        "y_min": 0.156,
+        "x_max": 0.721,
+        "y_max": 0.1956
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-11-03",
+      "display": "3 Nov 2026",
+      "printed": "11/03/26",
+      "second": "2026-11-03",
+      "box": {
+        "x_min": 0.4381,
+        "y_min": 0.3138,
+        "x_max": 0.5686,
+        "y_max": 0.3398
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 30.46,
+      "display": "$30.46",
+      "printed": null,
+      "second": 30.46,
+      "box": {
+        "x_min": 0.7545,
+        "y_min": 0.6383,
+        "x_max": 0.8655,
+        "y_max": 0.6667
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [
+        "totals don't add up"
+      ],
+      "notes": []
+    },
+    "tax": {
+      "value": 2.51,
+      "display": "$2.51",
+      "printed": null,
+      "second": 2.51,
+      "box": {
+        "x_min": 0.7729,
+        "y_min": 0.6862,
+        "x_max": 0.8627,
+        "y_max": 0.7145
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [
+        "totals don't add up"
+      ],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 33.97,
+      "display": "$33.97",
+      "printed": null,
+      "second": 33.97,
+      "box": {
+        "x_min": 0.7388,
+        "y_min": 0.7329,
+        "x_max": 0.8638,
+        "y_max": 0.7671
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [
+        "totals don't add up"
+      ],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Hinges 2pk",
+      "amount": 7.98
+    },
+    {
+      "description": "Wood Glue 8oz",
+      "amount": 5.49
+    },
+    {
+      "description": "Drill Bit Set",
+      "amount": 19.99
+    },
+    {
+      "description": "MEMBER DISCOUNT",
+      "amount": -3
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": false,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $30.46 + tax $2.51 = $32.97, but the total reads $33.97."
+  },
+  "status": "review",
+  "flaggedCount": 3,
+  "cost": {
+    "neurons": 196.2,
+    "calls": 7,
+    "ms": 10792
+  }
+}

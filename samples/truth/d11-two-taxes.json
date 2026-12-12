@@ -1,0 +1,88 @@
+{
+  "id": "d11-two-taxes",
+  "title": "Outdoor shop with two taxes",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "two tax lines (GST + PST): tax is their sum",
+  "image": "samples/d11-two-taxes.jpg",
+  "widthPx": 894,
+  "heightPx": 774,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Northern Lights Outfitters",
+      "accept": [
+        "Northern Lights Outfitters"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.16719468221301734,
+          "y_min": 0.15819082334060078,
+          "x_max": 0.8275281662908976,
+          "y_max": 0.2256717336886305
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-12-01",
+      "printed": "2026-12-01 11:48",
+      "boxes": [
+        {
+          "x_min": 0.3668345338279502,
+          "y_min": 0.3373119738674903,
+          "x_max": 0.63189219361717,
+          "y_max": 0.37775210200662146
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 74.48,
+      "boxes": [
+        {
+          "x_min": 0.7589541441642198,
+          "y_min": 0.6221840239926518,
+          "x_max": 0.8723778095288032,
+          "y_max": 0.676444751039648
+        }
+      ]
+    },
+    "tax": {
+      "value": 8.93,
+      "boxes": [
+        {
+          "x_min": 0.7783922711741471,
+          "y_min": 0.6746255248708011,
+          "x_max": 0.8730117831987556,
+          "y_max": 0.7285829686995317
+        },
+        {
+          "x_min": 0.7790262448440995,
+          "y_min": 0.7270671834625323,
+          "x_max": 0.873645756868708,
+          "y_max": 0.7810246272912629
+        }
+      ]
+    },
+    "total": {
+      "value": 83.41,
+      "boxes": [
+        {
+          "x_min": 0.747329746050056,
+          "y_min": 0.7795088420542635,
+          "x_max": 0.8743559220759928,
+          "y_max": 0.8402855057432979
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 74.48,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

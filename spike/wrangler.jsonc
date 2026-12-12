@@ -1,0 +1,8 @@
+{
+  // Day-1 spike only: a local proxy to Workers AI. Never deployed.
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "receipt-spike-local",
+  "main": "worker.ts",
+  "compatibility_date": "2026-12-08",
+  "ai": { "binding": "AI", "remote": true }
+}

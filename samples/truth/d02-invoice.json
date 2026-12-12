@@ -1,0 +1,82 @@
+{
+  "id": "d02-invoice",
+  "title": "Joinery invoice",
+  "kind": "invoice",
+  "difficulty": "easy",
+  "tests": "clean invoice baseline, pounds",
+  "image": "samples/d02-invoice.jpg",
+  "widthPx": 1584,
+  "heightPx": 1052,
+  "currency": "£",
+  "fields": {
+    "merchant": {
+      "value": "Brackenfield Joinery Ltd",
+      "accept": [
+        "Brackenfield Joinery Ltd"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.09595959595959595,
+          "y_min": 0.14300142585551331,
+          "x_max": 0.40155460858585856,
+          "y_max": 0.18292538022813687
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-10-12",
+      "printed": "12 October 2026",
+      "boxes": [
+        {
+          "x_min": 0.7904237689393939,
+          "y_min": 0.24405893536121673,
+          "x_max": 0.9040404040404041,
+          "y_max": 0.27067490494296575
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 651.5,
+      "boxes": [
+        {
+          "x_min": 0.8411458333333334,
+          "y_min": 0.6687856463878327,
+          "x_max": 0.9040404040404041,
+          "y_max": 0.7087096007604563
+        }
+      ]
+    },
+    "tax": {
+      "value": 130.3,
+      "boxes": [
+        {
+          "x_min": 0.8394689078282829,
+          "y_min": 0.7087096007604563,
+          "x_max": 0.9040404040404041,
+          "y_max": 0.7486335551330798
+        }
+      ]
+    },
+    "total": {
+      "value": 781.8,
+      "boxes": [
+        {
+          "x_min": 0.8225418244949495,
+          "y_min": 0.7486335551330798,
+          "x_max": 0.9040404040404041,
+          "y_max": 0.7933697718631179
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 651.5,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

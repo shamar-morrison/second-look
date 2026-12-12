@@ -1,0 +1,76 @@
+{
+  "id": "d10-cafe-euro",
+  "title": "German café receipt (euro, VAT included)",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "comma decimals, euro after the amount, DD.MM.YYYY date, VAT included not added",
+  "image": "samples/d10-cafe-euro.jpg",
+  "widthPx": 900,
+  "heightPx": 848,
+  "currency": "€",
+  "fields": {
+    "merchant": {
+      "value": "Café Lindenhof",
+      "accept": [
+        "Café Lindenhof",
+        "Lindenhof"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.32945109049479165,
+          "y_min": 0.14672937933004127,
+          "x_max": 0.6832796223958333,
+          "y_max": 0.20644824909714032
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-04-03",
+      "printed": "03.04.2026 14:05",
+      "boxes": [
+        {
+          "x_min": 0.3716445583767361,
+          "y_min": 0.3082928927439564,
+          "x_max": 0.6351204427083333,
+          "y_max": 0.34714752773068985
+        }
+      ]
+    },
+    "subtotal": {
+      "value": null,
+      "boxes": []
+    },
+    "tax": {
+      "value": 2.54,
+      "boxes": [
+        {
+          "x_min": 0.751085205078125,
+          "y_min": 0.6339478402767541,
+          "x_max": 0.864053955078125,
+          "y_max": 0.684297669608638
+        }
+      ]
+    },
+    "total": {
+      "value": 15.9,
+      "boxes": [
+        {
+          "x_min": 0.7176970757378472,
+          "y_min": 0.5795774639777418,
+          "x_max": 0.8651118977864584,
+          "y_max": 0.6364381898124263
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 15.9,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

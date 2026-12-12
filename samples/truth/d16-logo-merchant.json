@@ -1,0 +1,85 @@
+{
+  "id": "d16-logo-merchant",
+  "title": "Logo name vs legal name",
+  "kind": "receipt",
+  "difficulty": "medium",
+  "tests": "stylised logo at the top, a different company name in the footer",
+  "image": "samples/d16-logo-merchant.jpg",
+  "widthPx": 892,
+  "heightPx": 900,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "BLUE HERON kitchen & bar",
+      "accept": [
+        "BLUE HERON",
+        "Blue Heron Kitchen & Bar",
+        "Blue Heron Kitchen and Bar",
+        "Blue Heron Kitchen"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.20455097831418162,
+          "y_min": 0.133070068359375,
+          "x_max": 0.7884281996654288,
+          "y_max": 0.20578599717881946
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-05-23",
+      "printed": "05/23/2026 19:40",
+      "boxes": [
+        {
+          "x_min": 0.3658335048521581,
+          "y_min": 0.35321506076388887,
+          "x_max": 0.6313873427865752,
+          "y_max": 0.3870773654513889
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 42,
+      "boxes": [
+        {
+          "x_min": 0.7584511795386071,
+          "y_min": 0.6441383192274306,
+          "x_max": 0.8719750648122198,
+          "y_max": 0.6904134114583333
+        }
+      ]
+    },
+    "tax": {
+      "value": 3.89,
+      "boxes": [
+        {
+          "x_min": 0.7777746910471552,
+          "y_min": 0.6892400444878473,
+          "x_max": 0.8724515769513733,
+          "y_max": 0.7353194173177083
+        }
+      ]
+    },
+    "total": {
+      "value": 45.89,
+      "boxes": [
+        {
+          "x_min": 0.7458470092226037,
+          "y_min": 0.7343417697482639,
+          "x_max": 0.8729852924432455,
+          "y_max": 0.7861739095052084
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 42,
+    "itemCount": 4,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

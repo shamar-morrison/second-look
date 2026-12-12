@@ -1,0 +1,137 @@
+{
+  "id": "d14-bookshop-stain",
+  "generatedAt": "2026-12-12T16:21:28.192Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Laurel Books & Tea",
+      "display": "Laurel Books & Tea",
+      "printed": null,
+      "second": "Laurel Books & Tea",
+      "box": {
+        "x_min": 0.269,
+        "y_min": 0.1787,
+        "x_max": 0.7254,
+        "y_max": 0.2208
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-02-14",
+      "display": "14 Feb 2026",
+      "printed": "02/14/2026",
+      "second": "2026-02-14",
+      "box": {
+        "x_min": 0.3686,
+        "y_min": 0.3601,
+        "x_max": 0.5313,
+        "y_max": 0.3893
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 30.24,
+      "display": "$30.24",
+      "printed": null,
+      "second": 30.24,
+      "box": {
+        "x_min": 0.7623,
+        "y_min": 0.6651,
+        "x_max": 0.8702,
+        "y_max": 0.6977
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 1.81,
+      "display": "$1.81",
+      "printed": null,
+      "second": 1.81,
+      "box": {
+        "x_max": 0.87744140625,
+        "x_min": 0.78662109375,
+        "y_max": 0.755859375,
+        "y_min": 0.720703125
+      },
+      "boxFrom": "moondream",
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "Couldn't read this back from the page."
+      ]
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 32.05,
+      "display": "$32.05",
+      "printed": null,
+      "second": 32.05,
+      "box": {
+        "x_max": 0.8798828125,
+        "x_min": 0.7138671875,
+        "y_max": 0.8515625,
+        "y_min": 0.7265625
+      },
+      "boxFrom": "moondream",
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "Couldn't read this back from the page."
+      ]
+    }
+  },
+  "items": [
+    {
+      "description": "Paperback Novel",
+      "amount": 16.99
+    },
+    {
+      "description": "Dot Grid Notebook",
+      "amount": 8.5
+    },
+    {
+      "description": "Chai Latte",
+      "amount": 4.75
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $30.24 + tax $1.81 = $32.05."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 193.3,
+    "calls": 7,
+    "ms": 4748
+  }
+}

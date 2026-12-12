@@ -1,0 +1,142 @@
+{
+  "id": "d17-supplies-invoice",
+  "generatedAt": "2026-12-12T16:21:28.213Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Ashgrove Studio Supplies",
+      "display": "Ashgrove Studio Supplies",
+      "printed": null,
+      "second": "Ashgrove Studio Supplies",
+      "box": {
+        "x_min": 0.0968,
+        "y_min": 0.1256,
+        "x_max": 0.3701,
+        "y_max": 0.155
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-07-08",
+      "display": "8 Jul 2026",
+      "printed": "07/08/2026",
+      "second": "2026-06-30",
+      "box": {
+        "x_min": 0.8312,
+        "y_min": 0.2381,
+        "x_max": 0.9059,
+        "y_max": 0.254
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": [
+        "The second reader read 30 Jun 2026; the page and the sums support the main reading."
+      ]
+    },
+    "subtotal": {
+      "value": 225.25,
+      "display": "$225.25",
+      "printed": null,
+      "second": 225.25,
+      "box": {
+        "x_min": 0.8438,
+        "y_min": 0.6689,
+        "x_max": 0.9032,
+        "y_max": 0.6896
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 14.19,
+      "display": "$14.19",
+      "printed": null,
+      "second": 14.19,
+      "box": {
+        "x_min": 0.8523,
+        "y_min": 0.7643,
+        "x_max": 0.9029,
+        "y_max": 0.785
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 229.86,
+      "display": "$229.86",
+      "printed": null,
+      "second": 259.44,
+      "box": {
+        "x_min": 0.8352,
+        "y_min": 0.7985,
+        "x_max": 0.9032,
+        "y_max": 0.8215
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [
+        "models disagree",
+        "totals don't add up"
+      ],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Canvas panels, pack of 10",
+      "amount": 45
+    },
+    {
+      "description": "Acrylic paint set",
+      "amount": 62.5
+    },
+    {
+      "description": "Pro brush set",
+      "amount": 28.75
+    },
+    {
+      "description": "Studio easel",
+      "amount": 89
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": false,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $225.25 + tax $14.19 = $239.44, but the total reads $229.86."
+  },
+  "status": "review",
+  "flaggedCount": 1,
+  "cost": {
+    "neurons": 224.1,
+    "calls": 7,
+    "ms": 17060
+  }
+}

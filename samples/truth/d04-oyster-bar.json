@@ -1,0 +1,82 @@
+{
+  "id": "d04-oyster-bar",
+  "title": "Faded restaurant receipt with tip",
+  "kind": "receipt",
+  "difficulty": "medium",
+  "tests": "faded thermal print, tip line",
+  "image": "samples/d04-oyster-bar.jpg",
+  "widthPx": 904,
+  "heightPx": 894,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Saltmarsh Oyster Bar",
+      "accept": [
+        "Saltmarsh Oyster Bar"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.23998510310080198,
+          "y_min": 0.1404660628145973,
+          "x_max": 0.7429539503249447,
+          "y_max": 0.20295049680159397
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-09-04",
+      "printed": "Fri Sep 4 2026 8:41 PM",
+      "boxes": [
+        {
+          "x_min": 0.3149081880012445,
+          "y_min": 0.29462830545651564,
+          "x_max": 0.6754546038872373,
+          "y_max": 0.3354628731473714
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 93.5,
+      "boxes": [
+        {
+          "x_min": 0.7558269669524337,
+          "y_min": 0.5849990332686661,
+          "x_max": 0.8685170401514104,
+          "y_max": 0.633343246425825
+        }
+      ]
+    },
+    "tax": {
+      "value": 6.55,
+      "boxes": [
+        {
+          "x_min": 0.775593985498479,
+          "y_min": 0.6303903464502936,
+          "x_max": 0.869692507043349,
+          "y_max": 0.678242182038241
+        }
+      ]
+    },
+    "total": {
+      "value": 118.05,
+      "boxes": [
+        {
+          "x_min": 0.7251767858994745,
+          "y_min": 0.7211731093575223,
+          "x_max": 0.8721845508676714,
+          "y_max": 0.7758733079470778
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 93.5,
+    "itemCount": 4,
+    "tip": 18,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

@@ -1,0 +1,133 @@
+{
+  "id": "d02-invoice",
+  "generatedAt": "2026-12-12T16:21:28.139Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "£",
+  "fields": {
+    "merchant": {
+      "value": "Brackenfield Joinery Ltd",
+      "display": "Brackenfield Joinery Ltd",
+      "printed": null,
+      "second": "Brackenfield Joinery Ltd",
+      "box": {
+        "x_min": 0.0966,
+        "y_min": 0.1469,
+        "x_max": 0.4018,
+        "y_max": 0.183
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-10-12",
+      "display": "12 Oct 2026",
+      "printed": "12 October 2026",
+      "second": "2026-10-12",
+      "box": {
+        "x_min": 0.7907,
+        "y_min": 0.2457,
+        "x_max": 0.9037,
+        "y_max": 0.2652
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 651.5,
+      "display": "£651.50",
+      "printed": null,
+      "second": 651.5,
+      "box": {
+        "x_min": 0.8419,
+        "y_min": 0.6778,
+        "x_max": 0.9037,
+        "y_max": 0.7029
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 130.3,
+      "display": "£130.30",
+      "printed": null,
+      "second": 130.3,
+      "box": {
+        "x_min": 0.84,
+        "y_min": 0.7182,
+        "x_max": 0.9037,
+        "y_max": 0.7429
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 781.8,
+      "display": "£781.80",
+      "printed": null,
+      "second": 781.8,
+      "box": {
+        "x_min": 0.8232,
+        "y_min": 0.759,
+        "x_max": 0.9034,
+        "y_max": 0.7875
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Oak shelving, supply and fit",
+      "amount": 420
+    },
+    {
+      "description": "Materials",
+      "amount": 186.5
+    },
+    {
+      "description": "Call-out fee",
+      "amount": 45
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal £651.50 + tax £130.30 = £781.80."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 214.9,
+    "calls": 7,
+    "ms": 5226
+  }
+}

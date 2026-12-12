@@ -1,0 +1,139 @@
+{
+  "id": "d10-cafe-euro",
+  "generatedAt": "2026-12-12T16:21:28.175Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "€",
+  "fields": {
+    "merchant": {
+      "value": "Café Lindenhof",
+      "display": "Café Lindenhof",
+      "printed": null,
+      "second": "Café Lindenhof",
+      "box": {
+        "x_min": 0.33,
+        "y_min": 0.1557,
+        "x_max": 0.6828,
+        "y_max": 0.1934
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-04-03",
+      "display": "3 Apr 2026",
+      "printed": "03.04.2026",
+      "second": "2024-04-03",
+      "box": {
+        "x_min": 0.3739,
+        "y_min": 0.3125,
+        "x_max": 0.535,
+        "y_max": 0.3373
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": [
+        "The second reader read 3 Apr 2024; the page and the sums support the main reading."
+      ]
+    },
+    "subtotal": {
+      "value": 15.9,
+      "display": "15,90 €",
+      "printed": null,
+      "second": 15.9,
+      "box": {
+        "x_min": 0.72,
+        "y_min": 0.5908,
+        "x_max": 0.8211,
+        "y_max": 0.6191
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 2.54,
+      "display": "2,54 €",
+      "printed": null,
+      "second": null,
+      "box": {
+        "x_min": 0.7528,
+        "y_min": 0.6468,
+        "x_max": 0.8233,
+        "y_max": 0.671
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": [
+        "The second reader read nothing; the page and the sums support the main reading."
+      ]
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 15.9,
+      "display": "15,90 €",
+      "printed": null,
+      "second": 19.9,
+      "box": {
+        "x_min": 0.72,
+        "y_min": 0.5908,
+        "x_max": 0.8211,
+        "y_max": 0.6191
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": [
+        "The second reader read 19,90 €; the page and the sums support the main reading."
+      ]
+    }
+  },
+  "items": [
+    {
+      "description": "2 x Cappuccino",
+      "amount": 7.8
+    },
+    {
+      "description": "Apfelstrudel",
+      "amount": 4.9
+    },
+    {
+      "description": "Mineralwasser 0,51",
+      "amount": 3.2
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal 15,90 € = 15,90 € (tax 2,54 € already included)."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 193.7,
+    "calls": 7,
+    "ms": 5620
+  }
+}

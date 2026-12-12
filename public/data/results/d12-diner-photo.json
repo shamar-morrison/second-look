@@ -1,0 +1,143 @@
+{
+  "id": "d12-diner-photo",
+  "generatedAt": "2026-12-12T16:21:28.184Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Sunny Side Diner",
+      "display": "Sunny Side Diner",
+      "printed": null,
+      "second": "Sunny Side Diner",
+      "box": {
+        "x_max": 0.646484375,
+        "x_min": 0.267578125,
+        "y_max": 0.282958984375,
+        "y_min": 0.174072265625
+      },
+      "boxFrom": "moondream",
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "Couldn't read this back from the page."
+      ]
+    },
+    "date": {
+      "value": "2026-09-12",
+      "display": "12 Sept 2026",
+      "printed": "09/12/2026",
+      "second": "2026-09-12",
+      "box": {
+        "x_max": 0.5341796875,
+        "x_min": 0.3330078125,
+        "y_max": 0.3984375,
+        "y_min": 0.33984375
+      },
+      "boxFrom": "moondream",
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "Couldn't read this back from the page."
+      ]
+    },
+    "subtotal": {
+      "value": 22.75,
+      "display": "$22.75",
+      "printed": null,
+      "second": 22.75,
+      "box": {
+        "x_max": 0.86474609375,
+        "x_min": 0.72900390625,
+        "y_max": 0.6640625,
+        "y_min": 0.6015625
+      },
+      "boxFrom": "moondream",
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "Couldn't read this back from the page."
+      ]
+    },
+    "tax": {
+      "value": 1.71,
+      "display": "$1.71",
+      "printed": null,
+      "second": 1.71,
+      "box": {
+        "x_min": 0.7657,
+        "y_min": 0.6646,
+        "x_max": 0.8547,
+        "y_max": 0.6983
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 24.46,
+      "display": "$24.46",
+      "printed": null,
+      "second": 24.46,
+      "box": {
+        "x_min": 0.7375,
+        "y_min": 0.7151,
+        "x_max": 0.8623,
+        "y_max": 0.76
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Pancake Stack",
+      "amount": 9.75
+    },
+    {
+      "description": "Bacon Side",
+      "amount": 4.25
+    },
+    {
+      "description": "2 x Coffee",
+      "amount": 3.75
+    },
+    {
+      "description": "Orange Juice",
+      "amount": 5
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $22.75 + tax $1.71 = $24.46."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 195.3,
+    "calls": 7,
+    "ms": 5861
+  }
+}

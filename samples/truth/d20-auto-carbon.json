@@ -1,0 +1,82 @@
+{
+  "id": "d20-auto-carbon",
+  "title": "Faint carbon-copy repair order",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "faint purple carbon-copy ink, tax on parts only",
+  "image": "samples/d20-auto-carbon.jpg",
+  "widthPx": 1178,
+  "heightPx": 868,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Delta Auto Repair",
+      "accept": [
+        "Delta Auto Repair"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.32989533040640917,
+          "y_min": 0.14494485459569412,
+          "x_max": 0.6633668650188349,
+          "y_max": 0.2012094242781538
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-11-09",
+      "printed": "Nov 9, 2026",
+      "boxes": [
+        {
+          "x_min": 0.42662268543081494,
+          "y_min": 0.3385364163306452,
+          "x_max": 0.5713809779220607,
+          "y_max": 0.3742089337467598
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 364.49,
+      "boxes": [
+        {
+          "x_min": 0.7981046148795629,
+          "y_min": 0.6267618627592166,
+          "x_max": 0.902101267375849,
+          "y_max": 0.6742798414098502
+        }
+      ]
+    },
+    "tax": {
+      "value": 4.22,
+      "boxes": [
+        {
+          "x_min": 0.8282319410547538,
+          "y_min": 0.6718299971198156,
+          "x_max": 0.9026808422975913,
+          "y_max": 0.7186478997155819
+        }
+      ]
+    },
+    "total": {
+      "value": 368.71,
+      "boxes": [
+        {
+          "x_min": 0.7877259440656834,
+          "y_min": 0.7168979908464141,
+          "x_max": 0.9033304677551995,
+          "y_max": 0.7701247254824308
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 364.49,
+    "itemCount": 4,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

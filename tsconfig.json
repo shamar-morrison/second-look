@@ -1,0 +1,15 @@
+{
+  // Node: build scripts, sample generator, spike. The Worker and web pages have their own configs.
+  "compilerOptions": {
+    "target": "es2023",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "types": ["node"]
+  },
+  "include": ["spike/*.ts", "samples/*.ts", "scripts/**/*.ts", "src/**/*.ts", "vite.config.ts"],
+  "exclude": ["spike/worker.ts", "spike/worker-configuration.d.ts"]
+}

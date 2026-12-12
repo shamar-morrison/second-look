@@ -1,0 +1,84 @@
+{
+  "id": "d05-total-mismatch",
+  "title": "Hardware receipt that doesn't add up",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "printed total is $1.00 more than subtotal + tax",
+  "image": "samples/d05-total-mismatch.jpg",
+  "widthPx": 896,
+  "heightPx": 846,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Ironbark Hardware",
+      "accept": [
+        "Ironbark Hardware"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.28975445883614676,
+          "y_min": 0.1470065646701389,
+          "x_max": 0.7209310531616211,
+          "y_max": 0.20696328886857268
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-11-03",
+      "printed": "11/03/26",
+      "boxes": [
+        {
+          "x_min": 0.4365607670375279,
+          "y_min": 0.3107174271387411,
+          "x_max": 0.5691311700003487,
+          "y_max": 0.346249988456708
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 30.46,
+      "boxes": [
+        {
+          "x_min": 0.7529002598353794,
+          "y_min": 0.6287482511912678,
+          "x_max": 0.866222654070173,
+          "y_max": 0.6788044381648937
+        }
+      ]
+    },
+    "tax": {
+      "value": 2.51,
+      "boxes": [
+        {
+          "x_min": 0.7708707536969867,
+          "y_min": 0.677070924294474,
+          "x_max": 0.8654319218226841,
+          "y_max": 0.7267802353446365
+        }
+      ]
+    },
+    "total": {
+      "value": 33.97,
+      "boxes": [
+        {
+          "x_min": 0.7377285276140485,
+          "y_min": 0.724450366153221,
+          "x_max": 0.8646413258143834,
+          "y_max": 0.780517578125
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 30.46,
+    "itemCount": 4,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": false,
+  "problems": [
+    "totals don't add up"
+  ],
+  "expectFlag": "totals don't add up"
+}

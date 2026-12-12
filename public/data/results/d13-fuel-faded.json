@@ -1,0 +1,133 @@
+{
+  "id": "d13-fuel-faded",
+  "generatedAt": "2026-12-12T16:21:28.188Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "QuickFuel Gas & Go",
+      "display": "QuickFuel Gas & Go",
+      "printed": null,
+      "second": "QuickFuel Gas & Go",
+      "box": {
+        "x_min": 0.2789,
+        "y_min": 0.1786,
+        "x_max": 0.7328,
+        "y_max": 0.2278
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-11-18",
+      "display": "18 Nov 2026",
+      "printed": "11/18/2026",
+      "second": "2026-11-18",
+      "box": {
+        "x_min": 0.3728,
+        "y_min": 0.3592,
+        "x_max": 0.535,
+        "y_max": 0.3881
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 43.62,
+      "display": "$43.62",
+      "printed": null,
+      "second": 43.62,
+      "box": {
+        "x_min": 0.7528,
+        "y_min": 0.6806,
+        "x_max": 0.86,
+        "y_max": 0.7102
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 0.25,
+      "display": "$0.25",
+      "printed": null,
+      "second": 0.25,
+      "box": {
+        "x_min": 0.7706,
+        "y_min": 0.7345,
+        "x_max": 0.8589,
+        "y_max": 0.7655
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 43.87,
+      "display": "$43.87",
+      "printed": null,
+      "second": 43.87,
+      "box": {
+        "x_min": 0.7367,
+        "y_min": 0.7871,
+        "x_max": 0.8578,
+        "y_max": 0.8221
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "UNLEADED 11.402G @3.459",
+      "amount": 39.44
+    },
+    {
+      "description": "COFFEE 20OZ T",
+      "amount": 2.29
+    },
+    {
+      "description": "GRANOLA BAR T",
+      "amount": 1.89
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $43.62 + tax $0.25 = $43.87."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 195.7,
+    "calls": 7,
+    "ms": 6066
+  }
+}

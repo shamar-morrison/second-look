@@ -1,0 +1,162 @@
+[
+  {
+    "id": "d01-cafe",
+    "title": "Café receipt",
+    "kind": "receipt",
+    "difficulty": "easy",
+    "tests": "clean baseline",
+    "image": "samples/d01-cafe.jpg"
+  },
+  {
+    "id": "d02-invoice",
+    "title": "Joinery invoice",
+    "kind": "invoice",
+    "difficulty": "easy",
+    "tests": "clean invoice baseline, pounds",
+    "image": "samples/d02-invoice.jpg"
+  },
+  {
+    "id": "d03-grocery",
+    "title": "Long grocery receipt",
+    "kind": "receipt",
+    "difficulty": "medium",
+    "tests": "14 items, small print, tax on only two items, skew and grain",
+    "image": "samples/d03-grocery.jpg"
+  },
+  {
+    "id": "d04-oyster-bar",
+    "title": "Faded restaurant receipt with tip",
+    "kind": "receipt",
+    "difficulty": "medium",
+    "tests": "faded thermal print, tip line",
+    "image": "samples/d04-oyster-bar.jpg"
+  },
+  {
+    "id": "d05-total-mismatch",
+    "title": "Hardware receipt that doesn't add up",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "printed total is $1.00 more than subtotal + tax",
+    "image": "samples/d05-total-mismatch.jpg"
+  },
+  {
+    "id": "d06-deli-lowres",
+    "title": "Blurry low-resolution deli receipt",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "low resolution, heavy blur, strong JPEG compression",
+    "image": "samples/d06-deli-lowres.jpg"
+  },
+  {
+    "id": "d07-gift-card",
+    "title": "Gift card and balance due",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "\"Balance due\" and card payment printed after the real total",
+    "image": "samples/d07-gift-card.jpg"
+  },
+  {
+    "id": "d08-cash-change",
+    "title": "Corner shop, paid in cash",
+    "kind": "receipt",
+    "difficulty": "medium",
+    "tests": "cash tendered and change are bigger than the total",
+    "image": "samples/d08-cash-change.jpg"
+  },
+  {
+    "id": "d09-farm-stall",
+    "title": "Handwritten farm-stall receipt",
+    "kind": "receipt",
+    "difficulty": "medium",
+    "tests": "fully handwritten, no subtotal or tax",
+    "image": "samples/d09-farm-stall.jpg"
+  },
+  {
+    "id": "d10-cafe-euro",
+    "title": "German café receipt (euro, VAT included)",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "comma decimals, euro after the amount, DD.MM.YYYY date, VAT included not added",
+    "image": "samples/d10-cafe-euro.jpg"
+  },
+  {
+    "id": "d11-two-taxes",
+    "title": "Outdoor shop with two taxes",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "two tax lines (GST + PST): tax is their sum",
+    "image": "samples/d11-two-taxes.jpg"
+  },
+  {
+    "id": "d12-diner-photo",
+    "title": "Crumpled diner receipt, photographed at an angle",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "perspective tilt, creases, grain and a shadow",
+    "image": "samples/d12-diner-photo.jpg"
+  },
+  {
+    "id": "d13-fuel-faded",
+    "title": "Gas station receipt, faded at the bottom",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "thermal fade over the totals, fuel exempt from tax",
+    "image": "samples/d13-fuel-faded.jpg"
+  },
+  {
+    "id": "d14-bookshop-stain",
+    "title": "Coffee stain over the total",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "a stain partly covers the total",
+    "image": "samples/d14-bookshop-stain.jpg"
+  },
+  {
+    "id": "d15-trattoria-handwritten",
+    "title": "Card slip with handwritten tip and total",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "printed pre-tip amount next to a handwritten final total",
+    "image": "samples/d15-trattoria-handwritten.jpg"
+  },
+  {
+    "id": "d16-logo-merchant",
+    "title": "Logo name vs legal name",
+    "kind": "receipt",
+    "difficulty": "medium",
+    "tests": "stylised logo at the top, a different company name in the footer",
+    "image": "samples/d16-logo-merchant.jpg"
+  },
+  {
+    "id": "d17-supplies-invoice",
+    "title": "Invoice with several dates, a discount and shipping",
+    "kind": "invoice",
+    "difficulty": "hard",
+    "tests": "order, invoice, ship and due dates; discount and shipping between subtotal and total",
+    "image": "samples/d17-supplies-invoice.jpg"
+  },
+  {
+    "id": "d18-pharmacy-dense",
+    "title": "Long pharmacy receipt in tiny print",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "22 items in very small print",
+    "image": "samples/d18-pharmacy-dense.jpg"
+  },
+  {
+    "id": "d19-taproom-sideways",
+    "title": "Taproom receipt photographed sideways",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "document rotated 90° in the photo",
+    "image": "samples/d19-taproom-sideways.jpg"
+  },
+  {
+    "id": "d20-auto-carbon",
+    "title": "Faint carbon-copy repair order",
+    "kind": "receipt",
+    "difficulty": "hard",
+    "tests": "faint purple carbon-copy ink, tax on parts only",
+    "image": "samples/d20-auto-carbon.jpg"
+  }
+]

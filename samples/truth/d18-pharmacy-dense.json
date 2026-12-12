@@ -1,0 +1,82 @@
+{
+  "id": "d18-pharmacy-dense",
+  "title": "Long pharmacy receipt in tiny print",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "22 items in very small print",
+  "image": "samples/d18-pharmacy-dense.jpg",
+  "widthPx": 808,
+  "heightPx": 1300,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Willowbrook Pharmacy",
+      "accept": [
+        "Willowbrook Pharmacy"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.3022528922203744,
+          "y_min": 0.09525672325721155,
+          "x_max": 0.7239754554068688,
+          "y_max": 0.12534644493689903
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-03-30",
+      "printed": "03/30/2026 17:51",
+      "boxes": [
+        {
+          "x_min": 0.40049078913018255,
+          "y_min": 0.1770067420372596,
+          "x_max": 0.6206136269144492,
+          "y_max": 0.19678448016826924
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 156.26,
+      "boxes": [
+        {
+          "x_min": 0.7275895222578899,
+          "y_min": 0.7678391676682692,
+          "x_max": 0.8375360470006962,
+          "y_max": 0.7926686448317307
+        }
+      ]
+    },
+    "tax": {
+      "value": 8.59,
+      "boxes": [
+        {
+          "x_min": 0.7579664475846999,
+          "y_min": 0.7916532076322116,
+          "x_max": 0.836747122283029,
+          "y_max": 0.8160769418569711
+        }
+      ]
+    },
+    "total": {
+      "value": 164.85,
+      "boxes": [
+        {
+          "x_min": 0.7128087412012686,
+          "y_min": 0.8144851449819711,
+          "x_max": 0.8359583486424814,
+          "y_max": 0.8422971754807692
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 156.26,
+    "itemCount": 22,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

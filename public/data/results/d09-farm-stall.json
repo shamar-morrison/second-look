@@ -1,0 +1,127 @@
+{
+  "id": "d09-farm-stall",
+  "generatedAt": "2026-12-12T16:21:28.171Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Hillcrest Orchard",
+      "display": "Hillcrest Orchard",
+      "printed": null,
+      "second": "Hillcrest Orchard",
+      "box": {
+        "x_min": 0.3022,
+        "y_min": 0.1967,
+        "x_max": 0.4854,
+        "y_max": 0.2532
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-10-03",
+      "display": "3 Oct 2026",
+      "printed": "Oct 3, 2026",
+      "second": "2026-10-03",
+      "box": {
+        "x_min": 0.4022,
+        "y_min": 0.3355,
+        "x_max": 0.5888,
+        "y_max": 0.3817
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": 24.5,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "The second reader read $24.50; the page and the sums support the main reading."
+      ]
+    },
+    "tax": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 24.5,
+      "display": "$24.50",
+      "printed": null,
+      "second": 33.5,
+      "box": {
+        "x_min": 0.6944,
+        "y_min": 0.66,
+        "x_max": 0.8663,
+        "y_max": 0.7114
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": [
+        "The second reader read $33.50; the page and the sums support the main reading."
+      ]
+    }
+  },
+  "items": [
+    {
+      "description": "Honeycrisp 3 lb",
+      "amount": 7.5
+    },
+    {
+      "description": "Cider ½ gal",
+      "amount": 8
+    },
+    {
+      "description": "Apple butter",
+      "amount": 9
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": null,
+    "explanation": "Items $24.50 = $24.50."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 150.8,
+    "calls": 5,
+    "ms": 4203
+  }
+}

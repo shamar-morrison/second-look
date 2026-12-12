@@ -1,0 +1,82 @@
+{
+  "id": "d13-fuel-faded",
+  "title": "Gas station receipt, faded at the bottom",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "thermal fade over the totals, fuel exempt from tax",
+  "image": "samples/d13-fuel-faded.jpg",
+  "widthPx": 900,
+  "heightPx": 742,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "QuickFuel Gas & Go",
+      "accept": [
+        "QuickFuel Gas & Go"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.2789718967013889,
+          "y_min": 0.16924818506780662,
+          "x_max": 0.7337767198350694,
+          "y_max": 0.24293193148795486
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-11-18",
+      "printed": "11/18/2026 06:22",
+      "boxes": [
+        {
+          "x_min": 0.37082533094618053,
+          "y_min": 0.35575500652796493,
+          "x_max": 0.6344316948784722,
+          "y_max": 0.4018245398837601
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 43.62,
+      "boxes": [
+        {
+          "x_min": 0.7499034288194445,
+          "y_min": 0.6690808730626685,
+          "x_max": 0.8630943467881944,
+          "y_max": 0.7273283184699293
+        }
+      ]
+    },
+    "tax": {
+      "value": 0.25,
+      "boxes": [
+        {
+          "x_min": 0.7673969184027778,
+          "y_min": 0.7243637537377864,
+          "x_max": 0.8619136555989584,
+          "y_max": 0.7820181216833726
+        }
+      ]
+    },
+    "total": {
+      "value": 43.87,
+      "boxes": [
+        {
+          "x_min": 0.7339674207899306,
+          "y_min": 0.778033891456789,
+          "x_max": 0.8607329644097222,
+          "y_max": 0.8432758670611523
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 43.62,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

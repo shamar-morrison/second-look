@@ -1,0 +1,139 @@
+{
+  "id": "d20-auto-carbon",
+  "generatedAt": "2026-12-12T16:21:28.227Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Delta Auto Repair",
+      "display": "Delta Auto Repair",
+      "printed": null,
+      "second": "Delta Auto Repair",
+      "box": {
+        "x_min": 0.3319,
+        "y_min": 0.1544,
+        "x_max": 0.66,
+        "y_max": 0.1976
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-11-09",
+      "display": "9 Nov 2026",
+      "printed": "Nov 9, 2026",
+      "second": "2026-11-09",
+      "box": {
+        "x_max": 0.57421875,
+        "x_min": 0.42578125,
+        "y_max": 0.380615234375,
+        "y_min": 0.338134765625
+      },
+      "boxFrom": "moondream",
+      "confirmed": false,
+      "flags": [],
+      "notes": [
+        "Couldn't read this back from the page."
+      ]
+    },
+    "subtotal": {
+      "value": 364.49,
+      "display": "$364.49",
+      "printed": null,
+      "second": 364.49,
+      "box": {
+        "x_min": 0.7997,
+        "y_min": 0.6377,
+        "x_max": 0.8998,
+        "y_max": 0.6665
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 4.22,
+      "display": "$4.22",
+      "printed": null,
+      "second": 4.22,
+      "box": {
+        "x_min": 0.8298,
+        "y_min": 0.6815,
+        "x_max": 0.8994,
+        "y_max": 0.7097
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 368.71,
+      "display": "$368.71",
+      "printed": null,
+      "second": 368.71,
+      "box": {
+        "x_min": 0.7895,
+        "y_min": 0.7298,
+        "x_max": 0.9007,
+        "y_max": 0.7621
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Labor 2.5 hr @ 95.00",
+      "amount": 237.5
+    },
+    {
+      "description": "Brake pads, front (part)",
+      "amount": 64.99
+    },
+    {
+      "description": "Rotor resurfacing",
+      "amount": 50
+    },
+    {
+      "description": "Shop supplies",
+      "amount": 12
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $364.49 + tax $4.22 = $368.71."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 209.6,
+    "calls": 7,
+    "ms": 9905
+  }
+}

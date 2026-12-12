@@ -1,0 +1,82 @@
+{
+  "id": "d19-taproom-sideways",
+  "title": "Taproom receipt photographed sideways",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "document rotated 90° in the photo",
+  "image": "samples/d19-taproom-sideways.jpg",
+  "widthPx": 764,
+  "heightPx": 884,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Pine & Pour Taproom",
+      "accept": [
+        "Pine & Pour Taproom"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.1577838678010471,
+          "y_min": 0.2584664875565611,
+          "x_max": 0.21537549083769633,
+          "y_max": 0.7460230486425339
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-10-09",
+      "printed": "10/09/2026 18:26",
+      "boxes": [
+        {
+          "x_min": 0.3360397578534031,
+          "y_min": 0.3684424490950226,
+          "x_max": 0.372688972513089,
+          "y_max": 0.6360824377828054
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 31.5,
+      "boxes": [
+        {
+          "x_min": 0.6285381217277487,
+          "y_min": 0.12894160067873303,
+          "x_max": 0.6816713023560209,
+          "y_max": 0.24301824095022626
+        }
+      ]
+    },
+    "tax": {
+      "value": 3.15,
+      "boxes": [
+        {
+          "x_min": 0.6816713023560209,
+          "y_min": 0.12894160067873303,
+          "x_max": 0.7348044829842932,
+          "y_max": 0.2239995757918552
+        }
+      ]
+    },
+    "total": {
+      "value": 40.95,
+      "boxes": [
+        {
+          "x_min": 0.7879376636125655,
+          "y_min": 0.12894160067873303,
+          "x_max": 0.8474517342931938,
+          "y_max": 0.2566989536199095
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 31.5,
+    "itemCount": 3,
+    "tip": 6.3,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

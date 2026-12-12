@@ -1,0 +1,82 @@
+{
+  "id": "d15-trattoria-handwritten",
+  "title": "Card slip with handwritten tip and total",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "printed pre-tip amount next to a handwritten final total",
+  "image": "samples/d15-trattoria-handwritten.jpg",
+  "widthPx": 912,
+  "heightPx": 1028,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Trattoria Vela",
+      "accept": [
+        "Trattoria Vela"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.3376095420435855,
+          "y_min": 0.1231885383101289,
+          "x_max": 0.687191879540159,
+          "y_max": 0.17567319164944067
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-07-25",
+      "printed": "07/25/2026 21:10",
+      "boxes": [
+        {
+          "x_min": 0.3778560705352248,
+          "y_min": 0.2568387873905642,
+          "x_max": 0.6381153307462993,
+          "y_max": 0.29129182689384725
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 58,
+      "boxes": [
+        {
+          "x_min": 0.7491360045315927,
+          "y_min": 0.524199133253283,
+          "x_max": 0.8610538683439556,
+          "y_max": 0.5667490680857855
+        }
+      ]
+    },
+    "tax": {
+      "value": 4.64,
+      "boxes": [
+        {
+          "x_min": 0.7661634746350741,
+          "y_min": 0.5641814354328794,
+          "x_max": 0.8596556814093339,
+          "y_max": 0.6062176774911844
+        }
+      ]
+    },
+    "total": {
+      "value": 74.64,
+      "boxes": [
+        {
+          "x_min": 0.6961917542574698,
+          "y_min": 0.720652895678806,
+          "x_max": 0.853758828681812,
+          "y_max": 0.7807842803836332
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 58,
+    "itemCount": 4,
+    "tip": 12,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

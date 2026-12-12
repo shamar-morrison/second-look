@@ -1,0 +1,209 @@
+{
+  "id": "d18-pharmacy-dense",
+  "generatedAt": "2026-12-12T16:21:28.218Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Willowbrook Pharmacy",
+      "display": "Willowbrook Pharmacy",
+      "printed": null,
+      "second": "Willowbrook Pharmacy",
+      "box": {
+        "x_min": 0.3007,
+        "y_min": 0.0992,
+        "x_max": 0.7252,
+        "y_max": 0.1258
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-03-30",
+      "display": "30 Mar 2026",
+      "printed": "03/30/2026",
+      "second": "2026-03-30",
+      "box": {
+        "x_min": 0.401,
+        "y_min": 0.1792,
+        "x_max": 0.5384,
+        "y_max": 0.1927
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 156.26,
+      "display": "$156.26",
+      "printed": null,
+      "second": 156.26,
+      "box": {
+        "x_min": 0.7283,
+        "y_min": 0.7715,
+        "x_max": 0.8373,
+        "y_max": 0.7858
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 8.59,
+      "display": "$8.59",
+      "printed": null,
+      "second": 8.59,
+      "box": {
+        "x_min": 0.7587,
+        "y_min": 0.7965,
+        "x_max": 0.8366,
+        "y_max": 0.8104
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 164.85,
+      "display": "$164.85",
+      "printed": null,
+      "second": 164.85,
+      "box": {
+        "x_min": 0.7141,
+        "y_min": 0.8154,
+        "x_max": 0.8354,
+        "y_max": 0.8431
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "VITAMIN D3 2000IU",
+      "amount": 9.99
+    },
+    {
+      "description": "IBUPROFEN 200MG 100CT",
+      "amount": 8.49
+    },
+    {
+      "description": "BANDAGES ASSORTED",
+      "amount": 4.79
+    },
+    {
+      "description": "HAND SANITIZER 8OZ",
+      "amount": 3.49
+    },
+    {
+      "description": "TOOTHPASTE MINT",
+      "amount": 4.29
+    },
+    {
+      "description": "TOOTHBRUSH SOFT 2PK",
+      "amount": 5.99
+    },
+    {
+      "description": "DENTAL FLOSS",
+      "amount": 3.19
+    },
+    {
+      "description": "COTTON SWABS 500",
+      "amount": 3.99
+    },
+    {
+      "description": "SUNSCREEN SPF50",
+      "amount": 11.49
+    },
+    {
+      "description": "2 x LIP BALM",
+      "amount": 11.96
+    },
+    {
+      "description": "SHAMPOO 12OZ",
+      "amount": 6.79
+    },
+    {
+      "description": "CONDITIONER 12OZ",
+      "amount": 6.79
+    },
+    {
+      "description": "BODY WASH",
+      "amount": 7.49
+    },
+    {
+      "description": "RAZOR CARTRIDGES 4CT",
+      "amount": 14.99
+    },
+    {
+      "description": "COUGH DROPS 30CT",
+      "amount": 2.99
+    },
+    {
+      "description": "ALLERGY TABS 24CT",
+      "amount": 12.49
+    },
+    {
+      "description": "THERMOMETER DIGITAL",
+      "amount": 9.99
+    },
+    {
+      "description": "TISSUES 3PK",
+      "amount": 5.49
+    },
+    {
+      "description": "GREETING CARD",
+      "amount": 4.99
+    },
+    {
+      "description": "2 x WATER 1L",
+      "amount": 7.16
+    },
+    {
+      "description": "TRAIL MIX",
+      "amount": 3.99
+    },
+    {
+      "description": "PHONE CHARGER USB-C",
+      "amount": 14.99
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": false,
+    "explanation": "Subtotal $156.26 + tax $8.59 = $164.85. The line items add up to $165.82, not $156.26."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 282,
+    "calls": 7,
+    "ms": 17691
+  }
+}

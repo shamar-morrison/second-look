@@ -1,0 +1,33 @@
+{
+  "name": "ai-receipt-scanner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "spike:render": "tsx spike/render.ts",
+    "spike:run": "tsx spike/run.ts",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p worker && tsc --noEmit -p web",
+    "samples": "tsx samples/render.ts",
+    "check:difficulty": "tsx scripts/check-difficulty.ts",
+    "results": "tsx scripts/build-results.ts",
+    "proxy": "wrangler dev --config spike/wrangler.jsonc --port 8799",
+    "dev": "vite",
+    "dev:worker": "pnpm build && wrangler dev",
+    "build": "vite build",
+    "preview": "pnpm build && wrangler dev",
+    "deploy:check": "pnpm build && wrangler deploy --dry-run",
+    "deploy": "pnpm build && wrangler deploy"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "wrangler": "^4.173.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@phosphor-icons/core": "^2.1.1"
+  }
+}

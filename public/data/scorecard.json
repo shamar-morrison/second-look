@@ -1,0 +1,1663 @@
+{
+  "generatedAt": "2026-12-12T16:21:28.227Z",
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "summary": {
+    "documents": 20,
+    "fields": 120,
+    "reader": {
+      "correct": 119,
+      "accuracy": 99.2
+    },
+    "second": {
+      "correct": 112,
+      "accuracy": 93.3
+    },
+    "byDifficulty": {
+      "easy": {
+        "fields": 12,
+        "correct": 12,
+        "accuracy": 100
+      },
+      "medium": {
+        "fields": 30,
+        "correct": 30,
+        "accuracy": 100
+      },
+      "hard": {
+        "fields": 78,
+        "correct": 77,
+        "accuracy": 98.7
+      }
+    },
+    "flags": {
+      "wrong": 1,
+      "wrongFlagged": 1,
+      "catchRate": 100,
+      "flagged": 5,
+      "falseAlarms": 1,
+      "unflagged": 115,
+      "unflaggedCorrect": 115,
+      "unflaggedAccuracy": 100,
+      "byReason": {
+        "models disagree": {
+          "raised": 2,
+          "onWrong": 1
+        },
+        "totals don't add up": {
+          "raised": 5,
+          "onWrong": 1
+        },
+        "not read": {
+          "raised": 0,
+          "onWrong": 0
+        }
+      }
+    },
+    "boxes": {
+      "scored": 97,
+      "hits": 97,
+      "hitRate": 100
+    },
+    "cost": {
+      "neuronsPerDoc": 205,
+      "secondsPerDoc": 7.7
+    }
+  },
+  "docs": [
+    {
+      "id": "d01-cafe",
+      "title": "Café receipt",
+      "currency": "$",
+      "difficulty": "easy",
+      "tests": "clean baseline",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 194.9,
+      "ms": 6566,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Halfmoon Coffee Co.",
+          "read": "Halfmoon Coffee Co.",
+          "second": "Halfmoon Coffee Co.",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-06-09",
+          "read": "2026-06-09",
+          "second": "2026-06-09",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 11.2,
+          "read": 11.2,
+          "second": 11.2,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 1.01,
+          "read": 1.01,
+          "second": 1.01,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 12.21,
+          "read": 12.21,
+          "second": 12.21,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d02-invoice",
+      "title": "Joinery invoice",
+      "currency": "£",
+      "difficulty": "easy",
+      "tests": "clean invoice baseline, pounds",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 214.9,
+      "ms": 5226,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Brackenfield Joinery Ltd",
+          "read": "Brackenfield Joinery Ltd",
+          "second": "Brackenfield Joinery Ltd",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-10-12",
+          "read": "2026-10-12",
+          "second": "2026-10-12",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 651.5,
+          "read": 651.5,
+          "second": 651.5,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 130.3,
+          "read": 130.3,
+          "second": 130.3,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 781.8,
+          "read": 781.8,
+          "second": 781.8,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d03-grocery",
+      "title": "Long grocery receipt",
+      "currency": "$",
+      "difficulty": "medium",
+      "tests": "14 items, small print, tax on only two items, skew and grain",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 250.1,
+      "ms": 12189,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "RIVERSIDE FRESH FOODS",
+          "read": "RIVERSIDE FRESH FOODS",
+          "second": "RIVERSIDE FRESH FOODS",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-07-19",
+          "read": "2026-07-19",
+          "second": "2026-07-19",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 69.95,
+          "read": 69.95,
+          "second": 69.95,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 0.89,
+          "read": 0.89,
+          "second": 0.89,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 70.84,
+          "read": 70.84,
+          "second": 70.84,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d04-oyster-bar",
+      "title": "Faded restaurant receipt with tip",
+      "currency": "$",
+      "difficulty": "medium",
+      "tests": "faded thermal print, tip line",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 217.2,
+      "ms": 9755,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Saltmarsh Oyster Bar",
+          "read": "Saltmarsh Oyster Bar",
+          "second": "Saltmarsh Oyster Bar",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-09-04",
+          "read": "2026-09-04",
+          "second": "2026-09-04",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 93.5,
+          "read": 93.5,
+          "second": 93.5,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 6.55,
+          "read": 6.55,
+          "second": 6.55,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": 18,
+          "read": 18,
+          "second": 18,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 118.05,
+          "read": 118.05,
+          "second": 118.05,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d05-total-mismatch",
+      "title": "Hardware receipt that doesn't add up",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "printed total is $1.00 more than subtotal + tax",
+      "expectFlag": "totals don't add up",
+      "flaggedCount": 3,
+      "neurons": 196.2,
+      "ms": 10792,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Ironbark Hardware",
+          "read": "Ironbark Hardware",
+          "second": "Ironbark Hardware",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-11-03",
+          "read": "2026-11-03",
+          "second": "2026-11-03",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 30.46,
+          "read": 30.46,
+          "second": 30.46,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": true,
+          "flags": [
+            "totals don't add up"
+          ],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 2.51,
+          "read": 2.51,
+          "second": 2.51,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": true,
+          "flags": [
+            "totals don't add up"
+          ],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 33.97,
+          "read": 33.97,
+          "second": 33.97,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": true,
+          "flags": [
+            "totals don't add up"
+          ],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d06-deli-lowres",
+      "title": "Blurry low-resolution deli receipt",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "low resolution, heavy blur, strong JPEG compression",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 174.1,
+      "ms": 4560,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Maple Street Deli",
+          "read": "Maple Street Deli",
+          "second": "Maple Street Deli",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-10-21",
+          "read": "2026-10-21",
+          "second": "2026-10-21",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 19.7,
+          "read": 19.7,
+          "second": 19.7,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 1.18,
+          "read": 1.18,
+          "second": 1.18,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 20.88,
+          "read": 20.88,
+          "second": 20.88,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d07-gift-card",
+      "title": "Gift card and balance due",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "\"Balance due\" and card payment printed after the real total",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 194.6,
+      "ms": 4959,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Bramble & Birch Home",
+          "read": "Bramble & Birch Home",
+          "second": "Bramble & Birch Home",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-11-27",
+          "read": "2026-11-27",
+          "second": "2026-11-27",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 44.5,
+          "read": 44.5,
+          "second": 44.5,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 3.95,
+          "read": 3.95,
+          "second": 3.95,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": 30,
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 48.45,
+          "read": 48.45,
+          "second": 48.45,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d08-cash-change",
+      "title": "Corner shop, paid in cash",
+      "currency": "$",
+      "difficulty": "medium",
+      "tests": "cash tendered and change are bigger than the total",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 194.8,
+      "ms": 5607,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Corner Stop Market",
+          "read": "Corner Stop Market",
+          "second": "Corner Stop Market",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-08-15",
+          "read": "2026-08-15",
+          "second": "2026-08-15",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 9.16,
+          "read": 9.16,
+          "second": 9.16,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 0.57,
+          "read": 0.57,
+          "second": 0.57,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 9.73,
+          "read": 9.73,
+          "second": 9.73,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d09-farm-stall",
+      "title": "Handwritten farm-stall receipt",
+      "currency": "$",
+      "difficulty": "medium",
+      "tests": "fully handwritten, no subtotal or tax",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 150.8,
+      "ms": 4203,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Hillcrest Orchard",
+          "read": "Hillcrest Orchard",
+          "second": "Hillcrest Orchard",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-10-03",
+          "read": "2026-10-03",
+          "second": "2026-10-03",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": null,
+          "read": null,
+          "second": 24.5,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "tax",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 24.5,
+          "read": 24.5,
+          "second": 33.5,
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d10-cafe-euro",
+      "title": "German café receipt (euro, VAT included)",
+      "currency": "€",
+      "difficulty": "hard",
+      "tests": "comma decimals, euro after the amount, DD.MM.YYYY date, VAT included not added",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 193.7,
+      "ms": 5620,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Café Lindenhof",
+          "read": "Café Lindenhof",
+          "second": "Café Lindenhof",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-04-03",
+          "read": "2026-04-03",
+          "second": "2024-04-03",
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": null,
+          "read": 15.9,
+          "second": 15.9,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "tax",
+          "truth": 2.54,
+          "read": 2.54,
+          "second": null,
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 15.9,
+          "read": 15.9,
+          "second": 19.9,
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d11-two-taxes",
+      "title": "Outdoor shop with two taxes",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "two tax lines (GST + PST): tax is their sum",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 194.5,
+      "ms": 4843,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Northern Lights Outfitters",
+          "read": "Northern Lights Outfitters",
+          "second": "Northern Lights Outfitters",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-12-01",
+          "read": "2026-12-01",
+          "second": "2026-12-01",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 74.48,
+          "read": 74.48,
+          "second": 74.48,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 8.93,
+          "read": 8.93,
+          "second": null,
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 83.41,
+          "read": 83.41,
+          "second": 83.41,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d12-diner-photo",
+      "title": "Crumpled diner receipt, photographed at an angle",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "perspective tilt, creases, grain and a shadow",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 195.3,
+      "ms": 5861,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Sunny Side Diner",
+          "read": "Sunny Side Diner",
+          "second": "Sunny Side Diner",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-09-12",
+          "read": "2026-09-12",
+          "second": "2026-09-12",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 22.75,
+          "read": 22.75,
+          "second": 22.75,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 1.71,
+          "read": 1.71,
+          "second": 1.71,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 24.46,
+          "read": 24.46,
+          "second": 24.46,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d13-fuel-faded",
+      "title": "Gas station receipt, faded at the bottom",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "thermal fade over the totals, fuel exempt from tax",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 195.7,
+      "ms": 6066,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "QuickFuel Gas & Go",
+          "read": "QuickFuel Gas & Go",
+          "second": "QuickFuel Gas & Go",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-11-18",
+          "read": "2026-11-18",
+          "second": "2026-11-18",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 43.62,
+          "read": 43.62,
+          "second": 43.62,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 0.25,
+          "read": 0.25,
+          "second": 0.25,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 43.87,
+          "read": 43.87,
+          "second": 43.87,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d14-bookshop-stain",
+      "title": "Coffee stain over the total",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "a stain partly covers the total",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 193.3,
+      "ms": 4748,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Laurel Books & Tea",
+          "read": "Laurel Books & Tea",
+          "second": "Laurel Books & Tea",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-02-14",
+          "read": "2026-02-14",
+          "second": "2026-02-14",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 30.24,
+          "read": 30.24,
+          "second": 30.24,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 1.81,
+          "read": 1.81,
+          "second": 1.81,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 32.05,
+          "read": 32.05,
+          "second": 32.05,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d15-trattoria-handwritten",
+      "title": "Card slip with handwritten tip and total",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "printed pre-tip amount next to a handwritten final total",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 228.2,
+      "ms": 6800,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Trattoria Vela",
+          "read": "Trattoria Vela",
+          "second": "Trattoria Vela",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-07-25",
+          "read": "2026-07-25",
+          "second": "2026-07-25",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 58,
+          "read": 58,
+          "second": 58,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 4.64,
+          "read": 4.64,
+          "second": 4.64,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": 12,
+          "read": 12,
+          "second": 12,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 74.64,
+          "read": 74.64,
+          "second": 74.64,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d16-logo-merchant",
+      "title": "Logo name vs legal name",
+      "currency": "$",
+      "difficulty": "medium",
+      "tests": "stylised logo at the top, a different company name in the footer",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 194.1,
+      "ms": 5438,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "BLUE HERON kitchen & bar",
+          "read": "BLUE HERON",
+          "second": "BLUE HERON kitchen & bar",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-05-23",
+          "read": "2026-05-23",
+          "second": "2026-05-23",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 42,
+          "read": 42,
+          "second": 42,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 3.89,
+          "read": 3.89,
+          "second": 3.89,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 45.89,
+          "read": 45.89,
+          "second": 45.89,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d17-supplies-invoice",
+      "title": "Invoice with several dates, a discount and shipping",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "order, invoice, ship and due dates; discount and shipping between subtotal and total",
+      "expectFlag": null,
+      "flaggedCount": 1,
+      "neurons": 224.1,
+      "ms": 17060,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Ashgrove Studio Supplies",
+          "read": "Ashgrove Studio Supplies",
+          "second": "Ashgrove Studio Supplies",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-07-08",
+          "read": "2026-07-08",
+          "second": "2026-06-30",
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 225.25,
+          "read": 225.25,
+          "second": 225.25,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 14.19,
+          "read": 14.19,
+          "second": 14.19,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 229.86,
+          "read": 229.86,
+          "second": 259.44,
+          "correct": true,
+          "secondCorrect": false,
+          "flagged": true,
+          "flags": [
+            "models disagree",
+            "totals don't add up"
+          ],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d18-pharmacy-dense",
+      "title": "Long pharmacy receipt in tiny print",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "22 items in very small print",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 282,
+      "ms": 17691,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Willowbrook Pharmacy",
+          "read": "Willowbrook Pharmacy",
+          "second": "Willowbrook Pharmacy",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-03-30",
+          "read": "2026-03-30",
+          "second": "2026-03-30",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 156.26,
+          "read": 156.26,
+          "second": 156.26,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 8.59,
+          "read": 8.59,
+          "second": 8.59,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 164.85,
+          "read": 164.85,
+          "second": 164.85,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d19-taproom-sideways",
+      "title": "Taproom receipt photographed sideways",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "document rotated 90° in the photo",
+      "expectFlag": null,
+      "flaggedCount": 1,
+      "neurons": 193.2,
+      "ms": 5906,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Pine & Pour Taproom",
+          "read": "Pine & Pour Taproom",
+          "second": "Pine & Pour Taproom",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-10-09",
+          "read": "2026-10-09",
+          "second": "2026-10-09",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 31.5,
+          "read": 31.5,
+          "second": 31.5,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 3.15,
+          "read": 3.15,
+          "second": 3.15,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": 6.3,
+          "read": null,
+          "second": 6.3,
+          "correct": false,
+          "secondCorrect": true,
+          "flagged": true,
+          "flags": [
+            "models disagree",
+            "totals don't add up"
+          ],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 40.95,
+          "read": 40.95,
+          "second": 40.95,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    },
+    {
+      "id": "d20-auto-carbon",
+      "title": "Faint carbon-copy repair order",
+      "currency": "$",
+      "difficulty": "hard",
+      "tests": "faint purple carbon-copy ink, tax on parts only",
+      "expectFlag": null,
+      "flaggedCount": 0,
+      "neurons": 209.6,
+      "ms": 9905,
+      "fields": [
+        {
+          "field": "merchant",
+          "truth": "Delta Auto Repair",
+          "read": "Delta Auto Repair",
+          "second": "Delta Auto Repair",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "date",
+          "truth": "2026-11-09",
+          "read": "2026-11-09",
+          "second": "2026-11-09",
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "subtotal",
+          "truth": 364.49,
+          "read": 364.49,
+          "second": 364.49,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tax",
+          "truth": 4.22,
+          "read": 4.22,
+          "second": 4.22,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        },
+        {
+          "field": "tip",
+          "truth": null,
+          "read": null,
+          "second": null,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": null
+        },
+        {
+          "field": "total",
+          "truth": 368.71,
+          "read": 368.71,
+          "second": 368.71,
+          "correct": true,
+          "secondCorrect": true,
+          "flagged": false,
+          "flags": [],
+          "boxHit": true
+        }
+      ]
+    }
+  ]
+}

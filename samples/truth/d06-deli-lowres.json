@@ -1,0 +1,82 @@
+{
+  "id": "d06-deli-lowres",
+  "title": "Blurry low-resolution deli receipt",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "low resolution, heavy blur, strong JPEG compression",
+  "image": "samples/d06-deli-lowres.jpg",
+  "widthPx": 407,
+  "heightPx": 337,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Maple Street Deli",
+      "accept": [
+        "Maple Street Deli"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.27753171667588494,
+          "y_min": 0.16879892604236296,
+          "x_max": 0.7055468263879286,
+          "y_max": 0.24557870467078877
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-10-21",
+      "printed": "10/21/2026 12:37",
+      "boxes": [
+        {
+          "x_min": 0.36515065421045356,
+          "y_min": 0.3542343384441845,
+          "x_max": 0.6277910080631223,
+          "y_max": 0.4026833600538937
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 19.7,
+      "boxes": [
+        {
+          "x_min": 0.757911749645672,
+          "y_min": 0.64292915874624,
+          "x_max": 0.8709638477426714,
+          "y_max": 0.7018708417759859
+        }
+      ]
+    },
+    "tax": {
+      "value": 1.18,
+      "boxes": [
+        {
+          "x_min": 0.7780655042260094,
+          "y_min": 0.6971657492897727,
+          "x_max": 0.872530911876037,
+          "y_max": 0.7553231142421457
+        }
+      ]
+    },
+    "total": {
+      "value": 20.88,
+      "boxes": [
+        {
+          "x_min": 0.7476762079559596,
+          "y_min": 0.7514025030289104,
+          "x_max": 0.8742863477858822,
+          "y_max": 0.8174218162495822
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 19.7,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

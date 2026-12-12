@@ -1,0 +1,136 @@
+{
+  "id": "d19-taproom-sideways",
+  "generatedAt": "2026-12-12T16:21:28.222Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Pine & Pour Taproom",
+      "display": "Pine & Pour Taproom",
+      "printed": null,
+      "second": "Pine & Pour Taproom",
+      "box": {
+        "x_min": 0.1675,
+        "y_min": 0.2568,
+        "x_max": 0.2107,
+        "y_max": 0.7432
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-10-09",
+      "display": "9 Oct 2026",
+      "printed": "10/09/2026",
+      "second": "2026-10-09",
+      "box": {
+        "x_min": 0.3403,
+        "y_min": 0.4706,
+        "x_max": 0.3645,
+        "y_max": 0.6318
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 31.5,
+      "display": "$31.50",
+      "printed": null,
+      "second": 31.5,
+      "box": {
+        "x_min": 0.6414,
+        "y_min": 0.1312,
+        "x_max": 0.6688,
+        "y_max": 0.2393
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 3.15,
+      "display": "$3.15",
+      "printed": null,
+      "second": 3.15,
+      "box": {
+        "x_min": 0.6937,
+        "y_min": 0.1312,
+        "x_max": 0.7212,
+        "y_max": 0.22
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": 6.3,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [
+        "models disagree",
+        "totals don't add up"
+      ],
+      "notes": []
+    },
+    "total": {
+      "value": 40.95,
+      "display": "$40.95",
+      "printed": null,
+      "second": 40.95,
+      "box": {
+        "x_min": 0.7991,
+        "y_min": 0.1301,
+        "x_max": 0.8331,
+        "y_max": 0.254
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "2 x Hazy IPA",
+      "amount": 15
+    },
+    {
+      "description": "Soft Pretzel",
+      "amount": 9
+    },
+    {
+      "description": "Dry Cider",
+      "amount": 7.5
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": false,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $31.50 + tax $3.15 = $34.65, but the total reads $40.95."
+  },
+  "status": "review",
+  "flaggedCount": 1,
+  "cost": {
+    "neurons": 193.2,
+    "calls": 7,
+    "ms": 5906
+  }
+}

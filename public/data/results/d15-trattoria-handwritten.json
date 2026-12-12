@@ -1,0 +1,142 @@
+{
+  "id": "d15-trattoria-handwritten",
+  "generatedAt": "2026-12-12T16:21:28.199Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Trattoria Vela",
+      "display": "Trattoria Vela",
+      "printed": null,
+      "second": "Trattoria Vela",
+      "box": {
+        "x_min": 0.3388,
+        "y_min": 0.1318,
+        "x_max": 0.6859,
+        "y_max": 0.1659
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-07-25",
+      "display": "25 Jul 2026",
+      "printed": "07/25/2026 21:10",
+      "second": "2026-07-25",
+      "box": {
+        "x_min": 0.3799,
+        "y_min": 0.2607,
+        "x_max": 0.636,
+        "y_max": 0.285
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 58,
+      "display": "$58.00",
+      "printed": null,
+      "second": 58,
+      "box": {
+        "x_min": 0.7522,
+        "y_min": 0.5331,
+        "x_max": 0.8575,
+        "y_max": 0.5554
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 4.64,
+      "display": "$4.64",
+      "printed": null,
+      "second": 4.64,
+      "box": {
+        "x_min": 0.7692,
+        "y_min": 0.5725,
+        "x_max": 0.8564,
+        "y_max": 0.5948
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": 12,
+      "display": "$12.00",
+      "printed": null,
+      "second": 12,
+      "box": {
+        "x_min": 0.744,
+        "y_min": 0.6668,
+        "x_max": 0.8564,
+        "y_max": 0.6911
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 74.64,
+      "display": "$74.64",
+      "printed": null,
+      "second": 74.64,
+      "box": {
+        "x_min": 0.6946,
+        "y_min": 0.733,
+        "x_max": 0.8542,
+        "y_max": 0.7704
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Margherita",
+      "amount": 16
+    },
+    {
+      "description": "Lasagna",
+      "amount": 21
+    },
+    {
+      "description": "Tiramisu",
+      "amount": 9
+    },
+    {
+      "description": "House Red (glass)",
+      "amount": 12
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $58.00 + tax $4.64 + tip $12.00 = $74.64."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 228.2,
+    "calls": 8,
+    "ms": 6800
+  }
+}

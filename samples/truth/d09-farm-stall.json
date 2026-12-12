@@ -1,0 +1,68 @@
+{
+  "id": "d09-farm-stall",
+  "title": "Handwritten farm-stall receipt",
+  "kind": "receipt",
+  "difficulty": "medium",
+  "tests": "fully handwritten, no subtotal or tax",
+  "image": "samples/d09-farm-stall.jpg",
+  "widthPx": 890,
+  "heightPx": 778,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Hillcrest Orchard",
+      "accept": [
+        "Hillcrest Orchard"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.29905429797226124,
+          "y_min": 0.15687557112588368,
+          "x_max": 0.6811549497454354,
+          "y_max": 0.26824072516669345
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-10-03",
+      "printed": "Oct 3, 2026",
+      "boxes": [
+        {
+          "x_min": 0.40093486657303373,
+          "y_min": 0.3182084345878856,
+          "x_max": 0.5900475662745787,
+          "y_max": 0.3891742774943766
+        }
+      ]
+    },
+    "subtotal": {
+      "value": null,
+      "boxes": []
+    },
+    "tax": {
+      "value": null,
+      "boxes": []
+    },
+    "total": {
+      "value": 24.5,
+      "boxes": [
+        {
+          "x_min": 0.6920448560393259,
+          "y_min": 0.6428964806093348,
+          "x_max": 0.8691285551264045,
+          "y_max": 0.7225137823345116
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 24.5,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

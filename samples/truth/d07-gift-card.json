@@ -1,0 +1,82 @@
+{
+  "id": "d07-gift-card",
+  "title": "Gift card and balance due",
+  "kind": "receipt",
+  "difficulty": "hard",
+  "tests": "\"Balance due\" and card payment printed after the real total",
+  "image": "samples/d07-gift-card.jpg",
+  "widthPx": 894,
+  "heightPx": 860,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Bramble & Birch Home",
+      "accept": [
+        "Bramble & Birch Home"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.25147126131676456,
+          "y_min": 0.14228189157885174,
+          "x_max": 0.7595893467299357,
+          "y_max": 0.20080538017805233
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-11-27",
+      "printed": "11/27/2026 15:20",
+      "boxes": [
+        {
+          "x_min": 0.3709819204855285,
+          "y_min": 0.3023860487827035,
+          "x_max": 0.6360397168187221,
+          "y_max": 0.3387821641079215
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 44.5,
+      "boxes": [
+        {
+          "x_min": 0.7559249161073825,
+          "y_min": 0.5678492346475291,
+          "x_max": 0.8693484449279921,
+          "y_max": 0.6166838889898256
+        }
+      ]
+    },
+    "tax": {
+      "value": 3.95,
+      "boxes": [
+        {
+          "x_min": 0.7740949592334312,
+          "y_min": 0.6153196822765261,
+          "x_max": 0.8687144712580397,
+          "y_max": 0.6638813817223838
+        }
+      ]
+    },
+    "total": {
+      "value": 48.45,
+      "boxes": [
+        {
+          "x_min": 0.7410544581061241,
+          "y_min": 0.6620477720748547,
+          "x_max": 0.8680804975880873,
+          "y_max": 0.7167469113372092
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 44.5,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

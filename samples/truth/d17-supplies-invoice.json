@@ -1,0 +1,82 @@
+{
+  "id": "d17-supplies-invoice",
+  "title": "Invoice with several dates, a discount and shipping",
+  "kind": "invoice",
+  "difficulty": "hard",
+  "tests": "order, invoice, ship and due dates; discount and shipping between subtotal and total",
+  "image": "samples/d17-supplies-invoice.jpg",
+  "widthPx": 1632,
+  "heightPx": 1258,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Ashgrove Studio Supplies",
+      "accept": [
+        "Ashgrove Studio Supplies"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.09744199117024739,
+          "y_min": 0.11950829146586844,
+          "x_max": 0.370544059603822,
+          "y_max": 0.15695534904734698
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-07-08",
+      "printed": "07/08/2026",
+      "boxes": [
+        {
+          "x_min": 0.8312576892329198,
+          "y_min": 0.2359290191213732,
+          "x_max": 0.9058432485543045,
+          "y_max": 0.2588603833900537
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 225.25,
+      "boxes": [
+        {
+          "x_min": 0.8435742247338388,
+          "y_min": 0.6629194250546503,
+          "x_max": 0.9035462024165135,
+          "y_max": 0.6956542580609102
+        }
+      ]
+    },
+    "tax": {
+      "value": 14.19,
+      "boxes": [
+        {
+          "x_min": 0.8522455552045036,
+          "y_min": 0.7595822284255763,
+          "x_max": 0.9030263564165901,
+          "y_max": 0.7922337081739368
+        }
+      ]
+    },
+    "total": {
+      "value": 229.86,
+      "boxes": [
+        {
+          "x_min": 0.8356799705355775,
+          "y_min": 0.7916271409851947,
+          "x_max": 0.9028531242819393,
+          "y_max": 0.8283019922496025
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 225.25,
+    "itemCount": 4,
+    "tip": 0,
+    "fees": 12.95,
+    "discount": 22.53
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

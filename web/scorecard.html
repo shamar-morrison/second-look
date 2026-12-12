@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scorecard: how often Second Look is right</title>
+    <meta name="description" content="Accuracy and flag quality across 20 made-up receipts and invoices with known answers." />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header"></header>
+    <main class="wrap">
+      <section class="lede">
+        <h1>How often is it right, and does it know when it isn't?</h1>
+        <p id="lede-sub">Scored against made-up documents whose answers are known exactly.</p>
+      </section>
+
+      <section class="stats" id="stats" aria-label="Headline results"></section>
+
+      <section class="caveat" id="caveat"></section>
+
+      <section class="section" aria-labelledby="matrix-title">
+        <h2 id="matrix-title">Every field, every document</h2>
+        <p>Open any row to see that document in the reader.</p>
+        <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
+        <div class="legend" id="legend"></div>
+      </section>
+
+      <section class="section" aria-labelledby="how-title">
+        <h2 id="how-title">How a document is read</h2>
+        <p>No model is asked how confident it is. Doubt comes from checks that can be tested.</p>
+        <div class="how" id="how"></div>
+        <div class="reasons" id="reasons"></div>
+      </section>
+      <div style="height:48px"></div>
+    </main>
+    <footer class="site-footer"></footer>
+    <script type="module" src="./src/scorecard.ts"></script>
+  </body>
+</html>

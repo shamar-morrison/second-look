@@ -1,0 +1,133 @@
+{
+  "id": "d01-cafe",
+  "generatedAt": "2026-12-12T16:21:28.132Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Halfmoon Coffee Co.",
+      "display": "Halfmoon Coffee Co.",
+      "printed": null,
+      "second": "Halfmoon Coffee Co.",
+      "box": {
+        "x_min": 0.2562,
+        "y_min": 0.1604,
+        "x_max": 0.7347,
+        "y_max": 0.1938
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-06-09",
+      "display": "9 Jun 2026",
+      "printed": "06/09/2026",
+      "second": "2026-06-09",
+      "box": {
+        "x_min": 0.3682,
+        "y_min": 0.3264,
+        "x_max": 0.5322,
+        "y_max": 0.3516
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 11.2,
+      "display": "$11.20",
+      "printed": null,
+      "second": 11.2,
+      "box": {
+        "x_min": 0.7624,
+        "y_min": 0.6174,
+        "x_max": 0.8699,
+        "y_max": 0.6452
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 1.01,
+      "display": "$1.01",
+      "printed": null,
+      "second": 1.01,
+      "box": {
+        "x_min": 0.7817,
+        "y_min": 0.6679,
+        "x_max": 0.8699,
+        "y_max": 0.6957
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 12.21,
+      "display": "$12.21",
+      "printed": null,
+      "second": 12.21,
+      "box": {
+        "x_min": 0.7472,
+        "y_min": 0.7165,
+        "x_max": 0.8716,
+        "y_max": 0.7506
+      },
+      "boxFrom": "ocr",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Flat White",
+      "amount": 4.5
+    },
+    {
+      "description": "Almond Croissant",
+      "amount": 3.95
+    },
+    {
+      "description": "Sparkling Water",
+      "amount": 2.75
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $11.20 + tax $1.01 = $12.21."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 194.9,
+    "calls": 7,
+    "ms": 6566
+  }
+}

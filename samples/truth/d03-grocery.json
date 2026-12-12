@@ -1,0 +1,82 @@
+{
+  "id": "d03-grocery",
+  "title": "Long grocery receipt",
+  "kind": "receipt",
+  "difficulty": "medium",
+  "tests": "14 items, small print, tax on only two items, skew and grain",
+  "image": "samples/d03-grocery.jpg",
+  "widthPx": 870,
+  "heightPx": 1240,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "RIVERSIDE FRESH FOODS",
+      "accept": [
+        "RIVERSIDE FRESH FOODS"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.2794258205369971,
+          "y_min": 0.10128533147996471,
+          "x_max": 0.769623013200431,
+          "y_max": 0.14685924899193548
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-07-19",
+      "printed": "2026-07-19 18:03",
+      "boxes": [
+        {
+          "x_min": 0.39684792003412356,
+          "y_min": 0.20389660250756048,
+          "x_max": 0.6406362248563219,
+          "y_max": 0.2306641609438004
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 69.95,
+      "boxes": [
+        {
+          "x_min": 0.7282881813487787,
+          "y_min": 0.7027391987462197,
+          "x_max": 0.8334913231860632,
+          "y_max": 0.7351123440650201
+        }
+      ]
+    },
+    "tax": {
+      "value": 0.89,
+      "boxes": [
+        {
+          "x_min": 0.7436956997575431,
+          "y_min": 0.7324729673324093,
+          "x_max": 0.8316738786368535,
+          "y_max": 0.764318355437248
+        }
+      ]
+    },
+    "total": {
+      "value": 70.84,
+      "boxes": [
+        {
+          "x_min": 0.7120190149066092,
+          "y_min": 0.7607710315335181,
+          "x_max": 0.8298564340876436,
+          "y_max": 0.7970241423576109
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 69.95,
+    "itemCount": 14,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

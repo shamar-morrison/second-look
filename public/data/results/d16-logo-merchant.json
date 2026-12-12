@@ -1,0 +1,137 @@
+{
+  "id": "d16-logo-merchant",
+  "generatedAt": "2026-12-12T16:21:28.203Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "BLUE HERON",
+      "display": "BLUE HERON",
+      "printed": null,
+      "second": "BLUE HERON kitchen & bar",
+      "box": {
+        "x_min": 0.2091,
+        "y_min": 0.1478,
+        "x_max": 0.7707,
+        "y_max": 0.1911
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-05-23",
+      "display": "23 May 2026",
+      "printed": "05/23/2026",
+      "second": "2026-05-23",
+      "box": {
+        "x_min": 0.3677,
+        "y_min": 0.3567,
+        "x_max": 0.5303,
+        "y_max": 0.3794
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 42,
+      "display": "$42.00",
+      "printed": null,
+      "second": 42,
+      "box": {
+        "x_min": 0.7612,
+        "y_min": 0.6533,
+        "x_max": 0.8694,
+        "y_max": 0.6789
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 3.89,
+      "display": "$3.89",
+      "printed": null,
+      "second": 3.89,
+      "box": {
+        "x_min": 0.7808,
+        "y_min": 0.6994,
+        "x_max": 0.8705,
+        "y_max": 0.7256
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": null,
+      "display": null,
+      "printed": null,
+      "second": null,
+      "box": null,
+      "boxFrom": null,
+      "confirmed": false,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 45.89,
+      "display": "$45.89",
+      "printed": null,
+      "second": 45.89,
+      "box": {
+        "x_min": 0.7478,
+        "y_min": 0.7428,
+        "x_max": 0.8722,
+        "y_max": 0.7733
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Heron Burger",
+      "amount": 17
+    },
+    {
+      "description": "Fries",
+      "amount": 6
+    },
+    {
+      "description": "Caesar Salad",
+      "amount": 13
+    },
+    {
+      "description": "2 x Soda",
+      "amount": 6
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $42.00 + tax $3.89 = $45.89."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 194.1,
+    "calls": 7,
+    "ms": 5438
+  }
+}

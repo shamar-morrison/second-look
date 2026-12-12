@@ -1,0 +1,82 @@
+{
+  "id": "d01-cafe",
+  "title": "Café receipt",
+  "kind": "receipt",
+  "difficulty": "easy",
+  "tests": "clean baseline",
+  "image": "samples/d01-cafe.jpg",
+  "widthPx": 884,
+  "heightPx": 792,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Halfmoon Coffee Co.",
+      "accept": [
+        "Halfmoon Coffee Co."
+      ],
+      "boxes": [
+        {
+          "x_min": 0.25622171945701355,
+          "y_min": 0.15151515151515152,
+          "x_max": 0.7437782805429864,
+          "y_max": 0.20707070707070707
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-06-09",
+      "printed": "06/09/2026 09:12",
+      "boxes": [
+        {
+          "x_min": 0.36616233031674206,
+          "y_min": 0.32346906565656564,
+          "x_max": 0.6338023190045249,
+          "y_max": 0.358822601010101
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 11.2,
+      "boxes": [
+        {
+          "x_min": 0.7592265271493213,
+          "y_min": 0.6056265782828283,
+          "x_max": 0.8733031674208145,
+          "y_max": 0.6568813131313131
+        }
+      ]
+    },
+    "tax": {
+      "value": 1.01,
+      "boxes": [
+        {
+          "x_min": 0.7782451923076923,
+          "y_min": 0.6568813131313131,
+          "x_max": 0.8733031674208145,
+          "y_max": 0.708136047979798
+        }
+      ]
+    },
+    "total": {
+      "value": 12.21,
+      "boxes": [
+        {
+          "x_min": 0.745545814479638,
+          "y_min": 0.708136047979798,
+          "x_max": 0.8733031674208145,
+          "y_max": 0.7655460858585859
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 11.2,
+    "itemCount": 3,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found: Second Look</title>
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header"></header>
+    <main class="wrap">
+      <section class="lede">
+        <h1>That page isn't here.</h1>
+        <p><a href="/">Go to the reader</a> or <a href="/scorecard.html">see the scorecard</a>.</p>
+      </section>
+    </main>
+    <footer class="site-footer"></footer>
+    <script type="module">
+      import { chrome } from "./src/common.ts";
+      chrome("reader");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,82 @@
+{
+  "id": "d08-cash-change",
+  "title": "Corner shop, paid in cash",
+  "kind": "receipt",
+  "difficulty": "medium",
+  "tests": "cash tendered and change are bigger than the total",
+  "image": "samples/d08-cash-change.jpg",
+  "widthPx": 816,
+  "heightPx": 786,
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Corner Stop Market",
+      "accept": [
+        "Corner Stop Market"
+      ],
+      "boxes": [
+        {
+          "x_min": 0.262144500134038,
+          "y_min": 0.15809813831902036,
+          "x_max": 0.7273134717754289,
+          "y_max": 0.21739495740895357
+        }
+      ]
+    },
+    "date": {
+      "value": "2026-08-15",
+      "printed": "08/15/26 22:14",
+      "boxes": [
+        {
+          "x_min": 0.37853001613242954,
+          "y_min": 0.27978515625,
+          "x_max": 0.6146506515203738,
+          "y_max": 0.3171278004731234
+        }
+      ]
+    },
+    "subtotal": {
+      "value": 9.16,
+      "boxes": [
+        {
+          "x_min": 0.7613832062365962,
+          "y_min": 0.593378819278785,
+          "x_max": 0.8578012503829657,
+          "y_max": 0.6430525840390426
+        }
+      ]
+    },
+    "tax": {
+      "value": 0.57,
+      "boxes": [
+        {
+          "x_min": 0.7621893789253983,
+          "y_min": 0.6413199931913963,
+          "x_max": 0.8586072734757966,
+          "y_max": 0.690993757951654
+        }
+      ]
+    },
+    "total": {
+      "value": 9.73,
+      "boxes": [
+        {
+          "x_min": 0.7515465231502757,
+          "y_min": 0.6892611671040076,
+          "x_max": 0.8595103843539369,
+          "y_max": 0.7449064376093353
+        }
+      ]
+    }
+  },
+  "extras": {
+    "itemsSum": 9.16,
+    "itemCount": 4,
+    "tip": 0,
+    "fees": 0,
+    "discount": 0
+  },
+  "consistent": true,
+  "problems": [],
+  "expectFlag": null
+}

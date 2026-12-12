@@ -1,0 +1,142 @@
+{
+  "id": "d04-oyster-bar",
+  "generatedAt": "2026-12-12T16:21:28.155Z",
+  "live": false,
+  "models": {
+    "reader": "@cf/meta/llama-4-scout-17b-16e-instruct",
+    "second": "@cf/moondream/moondream3.1-9B-A2B"
+  },
+  "currency": "$",
+  "fields": {
+    "merchant": {
+      "value": "Saltmarsh Oyster Bar",
+      "display": "Saltmarsh Oyster Bar",
+      "printed": null,
+      "second": "Saltmarsh Oyster Bar",
+      "box": {
+        "x_min": 0.2406,
+        "y_min": 0.1504,
+        "x_max": 0.7434,
+        "y_max": 0.1941
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "date": {
+      "value": "2026-09-04",
+      "display": "4 Sept 2026",
+      "printed": "Fri Sep 4 2026",
+      "second": "2026-09-04",
+      "box": {
+        "x_min": 0.3158,
+        "y_min": 0.3015,
+        "x_max": 0.5442,
+        "y_max": 0.3317
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "subtotal": {
+      "value": 93.5,
+      "display": "$93.50",
+      "printed": null,
+      "second": 93.5,
+      "box": {
+        "x_min": 0.7583,
+        "y_min": 0.5951,
+        "x_max": 0.8667,
+        "y_max": 0.6236
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tax": {
+      "value": 6.55,
+      "display": "$6.55",
+      "printed": null,
+      "second": 6.55,
+      "box": {
+        "x_min": 0.7777,
+        "y_min": 0.6398,
+        "x_max": 0.8684,
+        "y_max": 0.6678
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "tip": {
+      "value": 18,
+      "display": "$18.00",
+      "printed": null,
+      "second": 18,
+      "box": {
+        "x_min": 0.7605,
+        "y_min": 0.6868,
+        "x_max": 0.8689,
+        "y_max": 0.7153
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    },
+    "total": {
+      "value": 118.05,
+      "display": "$118.05",
+      "printed": null,
+      "second": 118.05,
+      "box": {
+        "x_min": 0.7268,
+        "y_min": 0.731,
+        "x_max": 0.8711,
+        "y_max": 0.7651
+      },
+      "boxFrom": "both",
+      "confirmed": true,
+      "flags": [],
+      "notes": []
+    }
+  },
+  "items": [
+    {
+      "description": "Oysters (dozen)",
+      "amount": 36
+    },
+    {
+      "description": "Crab Cakes",
+      "amount": 17.5
+    },
+    {
+      "description": "Clam Linguine",
+      "amount": 24
+    },
+    {
+      "description": "2 x IPA",
+      "amount": 16
+    }
+  ],
+  "extras": {
+    "discount": null,
+    "fees": null
+  },
+  "checks": {
+    "totalsAddUp": true,
+    "itemsAddUp": true,
+    "explanation": "Subtotal $93.50 + tax $6.55 + tip $18.00 = $118.05."
+  },
+  "status": "ok",
+  "flaggedCount": 0,
+  "cost": {
+    "neurons": 217.2,
+    "calls": 8,
+    "ms": 9755
+  }
+}

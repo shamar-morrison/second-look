@@ -1,0 +1,3913 @@
+{
+  "summary": {
+    "ledger": {
+      "date": "2026-12-12",
+      "neurons": 2707.9917990662843,
+      "calls": 96,
+      "note": "+400 allowance for 5 streamed Moondream queries and 3 probes whose Neurons were not recorded"
+    },
+    "cost": {
+      "md_query": {
+        "n": 5,
+        "avgIn": 784,
+        "avgOut": 195,
+        "avgNeurons": 39.1,
+        "avgMs": 2471
+      },
+      "md_query_reasoning": {
+        "n": 1,
+        "avgIn": 784,
+        "avgOut": 184,
+        "avgNeurons": 38.1,
+        "avgMs": 3920
+      },
+      "scout_extract": {
+        "n": 5,
+        "avgIn": 1713,
+        "avgOut": 157,
+        "avgNeurons": 54.2,
+        "avgMs": 4681
+      },
+      "md_detect": {
+        "n": 50,
+        "avgIn": 740,
+        "avgOut": 5,
+        "avgNeurons": 20.6,
+        "avgMs": 340
+      },
+      "md_point": {
+        "n": 25,
+        "avgIn": 741,
+        "avgOut": 3,
+        "avgNeurons": 20.5,
+        "avgMs": 380
+      },
+      "scout_boxes": {
+        "n": 5,
+        "avgIn": 1693,
+        "avgOut": 136,
+        "avgNeurons": 52,
+        "avgMs": 4417
+      }
+    },
+    "extraction": {
+      "fields": 25,
+      "moondreamCorrect": 25,
+      "scoutCorrect": 25
+    },
+    "location": {
+      "fields": 25,
+      "mdDetectLabel": {
+        "centreHits": 23,
+        "meanIou": 0.51
+      },
+      "mdDetectValue": {
+        "centreHits": 24,
+        "meanIou": 0.58
+      },
+      "mdPointValue": {
+        "hits": 25
+      },
+      "scoutBoxes": {
+        "centreHits": 7
+      },
+      "tesseract": {
+        "found": 22,
+        "centreHits": 22
+      }
+    },
+    "doubt": {
+      "wrongFields": 0,
+      "wrongAndFlagged": 0,
+      "fieldsFlagged": 5
+    }
+  },
+  "rows": [
+    {
+      "doc": "r1-cafe-clean",
+      "field": "merchant",
+      "truth": "lanternloafcafe",
+      "moondream": "Lantern & Loaf Café",
+      "mdRight": true,
+      "scout": "Lantern & Loaf Cafe",
+      "scRight": true,
+      "labelIou": 0.43164914701918167,
+      "labelHit": true,
+      "valueIou": 0.49118696040113774,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.1465869042212945,
+      "ocrFound": true,
+      "ocrIou": 0.31072426857867375,
+      "ocrHit": true,
+      "ocrConf": 93.086578,
+      "flags": []
+    },
+    {
+      "doc": "r1-cafe-clean",
+      "field": "date",
+      "truth": "2026-03-14",
+      "moondream": "03/14/2026",
+      "mdRight": true,
+      "scout": "03/14/2026 08:42",
+      "scRight": true,
+      "labelIou": 0.4277893109530678,
+      "labelHit": true,
+      "valueIou": 0.6039783182294886,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.2000240108594536,
+      "ocrFound": true,
+      "ocrIou": 0.4100007338915774,
+      "ocrHit": true,
+      "ocrConf": 96.657303,
+      "flags": []
+    },
+    {
+      "doc": "r1-cafe-clean",
+      "field": "subtotal",
+      "truth": 15.1,
+      "moondream": 15.1,
+      "mdRight": true,
+      "scout": "$15.10",
+      "scRight": true,
+      "labelIou": 0.39670771381122716,
+      "labelHit": true,
+      "valueIou": 0,
+      "valueHit": false,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0,
+      "ocrFound": true,
+      "ocrIou": 0.5107207616806528,
+      "ocrHit": true,
+      "ocrConf": 46.30175,
+      "flags": []
+    },
+    {
+      "doc": "r1-cafe-clean",
+      "field": "tax",
+      "truth": 1.21,
+      "moondream": 1.21,
+      "mdRight": true,
+      "scout": "$1.21",
+      "scRight": true,
+      "labelIou": 0.42669267247422843,
+      "labelHit": true,
+      "valueIou": 0.27110946761542987,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0,
+      "ocrFound": false,
+      "ocrIou": 0,
+      "ocrHit": false,
+      "ocrConf": null,
+      "flags": [
+        "not found on page"
+      ]
+    },
+    {
+      "doc": "r1-cafe-clean",
+      "field": "total",
+      "truth": 16.31,
+      "moondream": 16.31,
+      "mdRight": true,
+      "scout": "$16.31",
+      "scRight": true,
+      "labelIou": 0.31317385661793795,
+      "labelHit": true,
+      "valueIou": 0.6143942959008334,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0,
+      "ocrFound": true,
+      "ocrIou": 0.5560255574357711,
+      "ocrHit": true,
+      "ocrConf": 96.036606,
+      "flags": []
+    },
+    {
+      "doc": "r1-cafe-clean",
+      "field": "_arith",
+      "itemsSum": 15.1,
+      "itemsOk": true,
+      "totalOk": true
+    },
+    {
+      "doc": "r2-grocery-skew",
+      "field": "merchant",
+      "truth": "greenfieldmarket",
+      "moondream": "GREENFIELD MARKET",
+      "mdRight": true,
+      "scout": "GREENFIELD MARKET",
+      "scRight": true,
+      "labelIou": 0.3183457664110565,
+      "labelHit": true,
+      "valueIou": 0.4160200356508124,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.14502374795507111,
+      "ocrFound": true,
+      "ocrIou": 0.27274904095612446,
+      "ocrHit": true,
+      "ocrConf": 96.287811,
+      "flags": []
+    },
+    {
+      "doc": "r2-grocery-skew",
+      "field": "date",
+      "truth": "2026-05-02",
+      "moondream": "2026-05-02",
+      "mdRight": true,
+      "scout": "2026-05-02",
+      "scRight": true,
+      "labelIou": 0.6099694623856323,
+      "labelHit": true,
+      "valueIou": 0.6936334064335764,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0,
+      "ocrFound": true,
+      "ocrIou": 0.6589294720218527,
+      "ocrHit": true,
+      "ocrConf": 95.292496,
+      "flags": []
+    },
+    {
+      "doc": "r2-grocery-skew",
+      "field": "subtotal",
+      "truth": 31.45,
+      "moondream": 31.45,
+      "mdRight": true,
+      "scout": "$31.45",
+      "scRight": true,
+      "labelIou": 0.7122270533633616,
+      "labelHit": true,
+      "valueIou": 0.6977271068361773,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.025184670158365886,
+      "ocrFound": true,
+      "ocrIou": 0.4904924635210754,
+      "ocrHit": true,
+      "ocrConf": 95.282761,
+      "flags": []
+    },
+    {
+      "doc": "r2-grocery-skew",
+      "field": "tax",
+      "truth": 0.79,
+      "moondream": 0.79,
+      "mdRight": true,
+      "scout": "$0.79",
+      "scRight": true,
+      "labelIou": 0.5581004905578513,
+      "labelHit": true,
+      "valueIou": 0.6424508223748592,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.017060019850477608,
+      "ocrFound": true,
+      "ocrIou": 0.49726324306056324,
+      "ocrHit": true,
+      "ocrConf": 95.515945,
+      "flags": []
+    },
+    {
+      "doc": "r2-grocery-skew",
+      "field": "total",
+      "truth": 32.24,
+      "moondream": 32.24,
+      "mdRight": true,
+      "scout": "$32.24",
+      "scRight": true,
+      "labelIou": 0.691677423216392,
+      "labelHit": true,
+      "valueIou": 0.5911408702562316,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.03988842671740889,
+      "ocrFound": true,
+      "ocrIou": 0.5047975958001275,
+      "ocrHit": true,
+      "ocrConf": 95.025642,
+      "flags": []
+    },
+    {
+      "doc": "r2-grocery-skew",
+      "field": "_arith",
+      "itemsSum": 31.45,
+      "itemsOk": true,
+      "totalOk": true
+    },
+    {
+      "doc": "r3-restaurant-faded-tip",
+      "field": "merchant",
+      "truth": "thecopperkettle",
+      "moondream": "The Copper Kettle",
+      "mdRight": true,
+      "scout": "The Copper Kettle",
+      "scRight": true,
+      "labelIou": 0.34232603721388155,
+      "labelHit": true,
+      "valueIou": 0.4284572100755319,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.14217338991571504,
+      "ocrFound": true,
+      "ocrIou": 0.3117806399164233,
+      "ocrHit": true,
+      "ocrConf": 96.256317,
+      "flags": []
+    },
+    {
+      "doc": "r3-restaurant-faded-tip",
+      "field": "date",
+      "truth": "2026-08-22",
+      "moondream": "Sat Aug 22 2026",
+      "mdRight": true,
+      "scout": "Sat Aug 22 2026",
+      "scRight": true,
+      "labelIou": 0.6068231559850046,
+      "labelHit": true,
+      "valueIou": 0.81192535044059,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.10827359175873386,
+      "ocrFound": true,
+      "ocrIou": 0.4335988891019764,
+      "ocrHit": true,
+      "ocrConf": 94.45665,
+      "flags": []
+    },
+    {
+      "doc": "r3-restaurant-faded-tip",
+      "field": "subtotal",
+      "truth": 66.5,
+      "moondream": 66.5,
+      "mdRight": true,
+      "scout": "$66.50",
+      "scRight": true,
+      "labelIou": 0.86947707840656,
+      "labelHit": true,
+      "valueIou": 0.7519125800503959,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.021078039973413374,
+      "ocrFound": true,
+      "ocrIou": 0.5014206998872155,
+      "ocrHit": true,
+      "ocrConf": 96.518906,
+      "flags": []
+    },
+    {
+      "doc": "r3-restaurant-faded-tip",
+      "field": "tax",
+      "truth": 3.66,
+      "moondream": 3.66,
+      "mdRight": true,
+      "scout": "$3.66",
+      "scRight": true,
+      "labelIou": 0.5362787301879774,
+      "labelHit": true,
+      "valueIou": 0.46006102937630666,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.0021006026481490783,
+      "ocrFound": true,
+      "ocrIou": 0.4896198682522531,
+      "ocrHit": true,
+      "ocrConf": 95.689384,
+      "flags": []
+    },
+    {
+      "doc": "r3-restaurant-faded-tip",
+      "field": "total",
+      "truth": 82.16,
+      "moondream": 82.16,
+      "mdRight": true,
+      "scout": "$82.16",
+      "scRight": true,
+      "labelIou": 0.8104214509983038,
+      "labelHit": true,
+      "valueIou": 0.8266442564672639,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.01881892072645852,
+      "ocrFound": false,
+      "ocrIou": 0,
+      "ocrHit": false,
+      "ocrConf": null,
+      "flags": [
+        "not found on page"
+      ]
+    },
+    {
+      "doc": "r3-restaurant-faded-tip",
+      "field": "_arith",
+      "itemsSum": 66.5,
+      "itemsOk": true,
+      "totalOk": true
+    },
+    {
+      "doc": "r4-invoice",
+      "field": "merchant",
+      "truth": "northgateprintstudioltd",
+      "moondream": "Northgate Print Studio Ltd",
+      "mdRight": true,
+      "scout": "Northgate Print Studio Ltd",
+      "scRight": true,
+      "labelIou": 0.7564382152486667,
+      "labelHit": true,
+      "valueIou": 0.6857801993332264,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.251707629813326,
+      "ocrFound": true,
+      "ocrIou": 0.6072689679608299,
+      "ocrHit": true,
+      "ocrConf": 95.877457,
+      "flags": []
+    },
+    {
+      "doc": "r4-invoice",
+      "field": "date",
+      "truth": "2026-09-18",
+      "moondream": "18 September 2026",
+      "mdRight": true,
+      "scout": "18 September 2026",
+      "scRight": true,
+      "labelIou": 0.46491886913613667,
+      "labelHit": true,
+      "valueIou": 0.6136590852224757,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.4288961681659328,
+      "ocrFound": true,
+      "ocrIou": 0.7825023847025979,
+      "ocrHit": true,
+      "ocrConf": 96.32576,
+      "flags": []
+    },
+    {
+      "doc": "r4-invoice",
+      "field": "subtotal",
+      "truth": 320,
+      "moondream": 320,
+      "mdRight": true,
+      "scout": "£320.00",
+      "scRight": true,
+      "labelIou": 0,
+      "labelHit": false,
+      "valueIou": 0.5947099083856753,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.004799461685475955,
+      "ocrFound": true,
+      "ocrIou": 0.5855503029212213,
+      "ocrHit": true,
+      "ocrConf": 96.866577,
+      "flags": []
+    },
+    {
+      "doc": "r4-invoice",
+      "field": "tax",
+      "truth": 64,
+      "moondream": 64,
+      "mdRight": true,
+      "scout": "£64.00",
+      "scRight": true,
+      "labelIou": 0.5459767424604298,
+      "labelHit": true,
+      "valueIou": 0.5327849992475283,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0,
+      "ocrFound": true,
+      "ocrIou": 0.5889388362628621,
+      "ocrHit": true,
+      "ocrConf": 96.150063,
+      "flags": []
+    },
+    {
+      "doc": "r4-invoice",
+      "field": "total",
+      "truth": 384,
+      "moondream": 384,
+      "mdRight": true,
+      "scout": "£384.00",
+      "scRight": true,
+      "labelIou": 0.5343110514515035,
+      "labelHit": true,
+      "valueIou": 0.8242881862971709,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.06761961237735457,
+      "ocrFound": true,
+      "ocrIou": 0.5916750808874842,
+      "ocrHit": true,
+      "ocrConf": 96.396942,
+      "flags": []
+    },
+    {
+      "doc": "r4-invoice",
+      "field": "_arith",
+      "itemsSum": 320,
+      "itemsOk": true,
+      "totalOk": true
+    },
+    {
+      "doc": "r5-total-mismatch",
+      "field": "merchant",
+      "truth": "pinecresthardware",
+      "moondream": "Pinecrest Hardware",
+      "mdRight": true,
+      "scout": "Pinecrest Hardware",
+      "scRight": true,
+      "labelIou": 0.46940564579472066,
+      "labelHit": true,
+      "valueIou": 0.43013266347723406,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.13051146917312792,
+      "ocrFound": true,
+      "ocrIou": 0.2954561279018148,
+      "ocrHit": true,
+      "ocrConf": 96.419571,
+      "flags": []
+    },
+    {
+      "doc": "r5-total-mismatch",
+      "field": "date",
+      "truth": "2026-11-03",
+      "moondream": "11/03/26",
+      "mdRight": true,
+      "scout": "11/03/26",
+      "scRight": true,
+      "labelIou": 0.6346598612213636,
+      "labelHit": true,
+      "valueIou": 0.5939765367840968,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.21663054707663434,
+      "ocrFound": true,
+      "ocrIou": 0.6028005895329573,
+      "ocrHit": true,
+      "ocrConf": 96.095695,
+      "flags": []
+    },
+    {
+      "doc": "r5-total-mismatch",
+      "field": "subtotal",
+      "truth": 25.44,
+      "moondream": 25.44,
+      "mdRight": true,
+      "scout": "$25.44",
+      "scRight": true,
+      "labelIou": 0,
+      "labelHit": false,
+      "valueIou": 0.7333190925021382,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.12487072656367355,
+      "ocrFound": true,
+      "ocrIou": 0.4641264899569608,
+      "ocrHit": true,
+      "ocrConf": 96.13446,
+      "flags": [
+        "totals don't add up"
+      ]
+    },
+    {
+      "doc": "r5-total-mismatch",
+      "field": "tax",
+      "truth": 1.65,
+      "moondream": 1.65,
+      "mdRight": true,
+      "scout": "$1.65",
+      "scRight": true,
+      "labelIou": 0.6378751120360348,
+      "labelHit": true,
+      "valueIou": 0.4651795885795271,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": false,
+      "scoutIou": 0.045917059051508405,
+      "ocrFound": true,
+      "ocrIou": 0.46576001476917794,
+      "ocrHit": true,
+      "ocrConf": 96.587982,
+      "flags": [
+        "totals don't add up"
+      ]
+    },
+    {
+      "doc": "r5-total-mismatch",
+      "field": "total",
+      "truth": 28.09,
+      "moondream": 28.09,
+      "mdRight": true,
+      "scout": "$28.09",
+      "scRight": true,
+      "labelIou": 0.6967100144174533,
+      "labelHit": true,
+      "valueIou": 0.6907123774425569,
+      "valueHit": true,
+      "pointHit": true,
+      "scoutHit": true,
+      "scoutIou": 0.20512896026225244,
+      "ocrFound": false,
+      "ocrIou": 0,
+      "ocrHit": false,
+      "ocrConf": null,
+      "flags": [
+        "not found on page",
+        "totals don't add up"
+      ]
+    },
+    {
+      "doc": "r5-total-mismatch",
+      "field": "_arith",
+      "itemsSum": 27.44,
+      "itemsOk": true,
+      "totalOk": false
+    }
+  ],
+  "raw": {
+    "r1-cafe-clean": {
+      "md_query": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean md query",
+        "ms": 2236,
+        "inTok": 784,
+        "outTok": 186,
+        "neurons": 38.29090881347656,
+        "result": {
+          "answer": "{\n  \"merchant\": \"Lantern & Loaf Caf\\u00e9\",\n  \"date\": \"03/14/2026\",\n  \"items\": [\n    {\n      \"description\": \"Oat Latte 12oz\",\n      \"amount\": 4.75\n    },\n    {\n      \"description\": \"2 x Cardamom Bun\",\n      \"amount\": 7.0\n    },\n    {\n      \"description\": \"Drip Coffee\",\n      \"amount\": 2.5\n    },\n    {\n      \"description\": \"Extra Shot\",\n      \"amount\": 0.85\n    }\n  ],\n  \"discount\": null,\n  \"subtotal\": 15.1,\n  \"tax\": 1.21,\n  \"tip\": 0.0,\n  \"total\": 16.31\n}",
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 1955.473873007577,
+            "input_tokens": 784,
+            "output_tokens": 186,
+            "prefill_time_ms": 42.322892986703664,
+            "ttft_ms": 42.83241697703488
+          },
+          "objects": null,
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "scout_extract": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r1-cafe-clean scout extract",
+        "ms": 3981,
+        "inTok": 1539,
+        "outTok": 146,
+        "neurons": 49.056613,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": \"03/14/2026 08:42\",\n  \"items\": [\n    {\"amount\": \"$4.75\", \"description\": \"Oat Latte 12oz\"},\n    {\"amount\": \"$7.00\", \"description\": \"2 x Cardamom Bun\"},\n    {\"amount\": \"$2.50\", \"description\": \"Drip Coffee\"},\n    {\"amount\": \"$0.85\", \"description\": \"Extra Shot\"}\n  ],\n  \"merchant\": \"Lantern & Loaf Cafe\",\n  \"subtotal\": \"$15.10\",\n  \"tax\": \"$1.21\",\n  \"tip\": null,\n  \"total\": \"$16.31\"\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089483,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-e277ac62-b8a2-4a45-9647-ac08baec0716",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": "03/14/2026 08:42",
+            "items": [
+              {
+                "amount": "$4.75",
+                "description": "Oat Latte 12oz"
+              },
+              {
+                "amount": "$7.00",
+                "description": "2 x Cardamom Bun"
+              },
+              {
+                "amount": "$2.50",
+                "description": "Drip Coffee"
+              },
+              {
+                "amount": "$0.85",
+                "description": "Extra Shot"
+              }
+            ],
+            "merchant": "Lantern & Loaf Cafe",
+            "subtotal": "$15.10",
+            "tax": "$1.21",
+            "tip": null,
+            "total": "$16.31"
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1539,
+            "completion_tokens": 146,
+            "total_tokens": 1685,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 49.057273864746094
+          }
+        }
+      },
+      "detect_label_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect label merchant",
+        "ms": 472,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.74400301114656,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 89.1270840074867,
+            "ttft_ms": 179.41074800910428
+          },
+          "objects": [
+            {
+              "x_max": 0.759765625,
+              "x_min": 0.240234375,
+              "y_max": 0.168701171875,
+              "y_min": 0.126220703125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect value merchant",
+        "ms": 270,
+        "inTok": 747,
+        "outTok": 4,
+        "neurons": 20.73636245727539,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.709362991852686,
+            "input_tokens": 747,
+            "output_tokens": 4,
+            "prefill_time_ms": 41.66886501479894,
+            "ttft_ms": 53.19896200671792
+          },
+          "objects": [
+            {
+              "x_max": 0.759765625,
+              "x_min": 0.240234375,
+              "y_max": 0.171630859375,
+              "y_min": 0.123291015625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean point value merchant",
+        "ms": 238,
+        "inTok": 746,
+        "outTok": 3,
+        "neurons": 20.618183135986328,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 29.71663500647992,
+            "input_tokens": 746,
+            "output_tokens": 3,
+            "prefill_time_ms": 43.73244498856366,
+            "ttft_ms": 59.51320199528709
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.1494140625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect label date",
+        "ms": 577,
+        "inTok": 736,
+        "outTok": 4,
+        "neurons": 20.436363220214844,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 66.6562209953554,
+            "input_tokens": 736,
+            "output_tokens": 4,
+            "prefill_time_ms": 245.6730569829233,
+            "ttft_ms": 286.70326399151236
+          },
+          "objects": [
+            {
+              "x_max": 0.5712890625,
+              "x_min": 0.4287109375,
+              "y_max": 0.326171875,
+              "y_min": 0.279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect value date",
+        "ms": 309,
+        "inTok": 744,
+        "outTok": 4,
+        "neurons": 20.654544830322266,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 66.17714898311533,
+            "input_tokens": 744,
+            "output_tokens": 4,
+            "prefill_time_ms": 50.2584470086731,
+            "ttft_ms": 65.25530302315019
+          },
+          "objects": [
+            {
+              "x_max": 0.58447265625,
+              "x_min": 0.36083984375,
+              "y_max": 0.326171875,
+              "y_min": 0.279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean point value date",
+        "ms": 998,
+        "inTok": 743,
+        "outTok": 3,
+        "neurons": 20.53636360168457,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 39.9529580026865,
+            "input_tokens": 743,
+            "output_tokens": 3,
+            "prefill_time_ms": 219.4194360054098,
+            "ttft_ms": 439.7800050210208
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.4765625,
+              "y": 0.3046875
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect label subtotal",
+        "ms": 311,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 62.973147025331855,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 37.41832499508746,
+            "ttft_ms": 60.90994199621491
+          },
+          "objects": [
+            {
+              "x_max": 0.837646484375,
+              "x_min": 0.756103515625,
+              "y_max": 0.6591796875,
+              "y_min": 0.6064453125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect value subtotal",
+        "ms": 396,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 32.29269900475629,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 206.74470299854875,
+            "ttft_ms": 213.754586991854
+          },
+          "objects": [
+            {
+              "x_max": 0.8837890625,
+              "x_min": 0.7724609375,
+              "y_max": 0.6876220703125,
+              "y_min": 0.6561279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean point value subtotal",
+        "ms": 328,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 54.65576800634153,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 88.73615899938159,
+            "ttft_ms": 96.08479097369128
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.796875,
+              "y": 0.62890625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect label tax",
+        "ms": 198,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.53310301038437,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 21.78837198880501,
+            "ttft_ms": 22.263346007093787
+          },
+          "objects": [
+            {
+              "x_max": 0.8681640625,
+              "x_min": 0.7568359375,
+              "y_max": 0.688720703125,
+              "y_min": 0.655029296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect value tax",
+        "ms": 328,
+        "inTok": 741,
+        "outTok": 7,
+        "neurons": 20.845455169677734,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 116.34352599503472,
+            "input_tokens": 741,
+            "output_tokens": 7,
+            "prefill_time_ms": 36.651820002589375,
+            "ttft_ms": 52.92235501110554
+          },
+          "objects": [
+            {
+              "x_max": 0.8807373046875,
+              "x_min": 0.8380126953125,
+              "y_max": 0.6866455078125,
+              "y_min": 0.6571044921875
+            },
+            {
+              "x_max": 0.8868408203125,
+              "x_min": 0.8397216796875,
+              "y_max": 0.72735595703125,
+              "y_min": 0.70233154296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean point value tax",
+        "ms": 858,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.31658700434491,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 211.47553299670108,
+            "ttft_ms": 227.62093399069272
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.859375,
+              "y": 0.671875
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect label total",
+        "ms": 710,
+        "inTok": 737,
+        "outTok": 16,
+        "neurons": 21.554546356201172,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "length",
+          "metrics": {
+            "decode_time_ms": 292.76662998017855,
+            "input_tokens": 737,
+            "output_tokens": 16,
+            "prefill_time_ms": 43.888361018616706,
+            "ttft_ms": 67.35272699734196
+          },
+          "objects": [
+            {
+              "x_max": 0.841552734375,
+              "x_min": 0.760009765625,
+              "y_max": 0.72900390625,
+              "y_min": 0.69287109375
+            },
+            {
+              "x_max": 0.822998046875,
+              "x_min": 0.755126953125,
+              "y_max": 0.67901611328125,
+              "y_min": 0.64910888671875
+            },
+            {
+              "x_max": 0.8116455078125,
+              "x_min": 0.7664794921875,
+              "y_max": 0.646240234375,
+              "y_min": 0.611572265625
+            },
+            {
+              "x_max": 0.8154296875,
+              "x_min": 0.7626953125,
+              "y_max": 0.59716796875,
+              "y_min": 0.56689453125
+            },
+            {
+              "x_max": 0.8165283203125,
+              "x_min": 0.7615966796875,
+              "y_max": 0.5474853515625,
+              "y_min": 0.5150146484375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean detect value total",
+        "ms": 204,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.57969300425611,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 24.562417005654424,
+            "ttft_ms": 25.017031002789736
+          },
+          "objects": [
+            {
+              "x_max": 0.88232421875,
+              "x_min": 0.79736328125,
+              "y_max": 0.7529296875,
+              "y_min": 0.7001953125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r1-cafe-clean point value total",
+        "ms": 358,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 42.76412399485707,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 89.99632901395671,
+            "ttft_ms": 165.77518699341454
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.83984375,
+              "y": 0.7265625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "scout_boxes": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r1-cafe-clean scout boxes",
+        "ms": 4978,
+        "inTok": 1519,
+        "outTok": 137,
+        "neurons": 47.87091064453125,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\"date\": [0.500000, 0.300000, 0.700000, 0.350000], \"merchant\": [0.500000, 0.150000, 0.800000, 0.250000], \"subtotal\": [0.500000, 0.600000, 0.700000, 0.650000], \"tax\": [0.500000, 0.650000, 0.700000, 0.700000], \"total\": [0.500000, 0.700000, 0.700000, 0.750000]}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089608,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-14f33309-0a55-4fc3-8a20-776a46b05d38",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": [
+              0.5,
+              0.3,
+              0.7,
+              0.35
+            ],
+            "merchant": [
+              0.5,
+              0.15,
+              0.8,
+              0.25
+            ],
+            "subtotal": [
+              0.5,
+              0.6,
+              0.7,
+              0.65
+            ],
+            "tax": [
+              0.5,
+              0.65,
+              0.7,
+              0.7
+            ],
+            "total": [
+              0.5,
+              0.7,
+              0.7,
+              0.75
+            ]
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1519,
+            "completion_tokens": 137,
+            "total_tokens": 1656,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 47.87091064453125
+          }
+        }
+      }
+    },
+    "r2-grocery-skew": {
+      "md_query": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew md query",
+        "ms": 3548,
+        "inTok": 784,
+        "outTok": 296,
+        "neurons": 48.29090881347656,
+        "result": {
+          "answer": "{\n  \"merchant\": \"GREENFIELD MARKET\",\n  \"date\": \"2026-05-02\",\n  \"items\": [\n    {\n      \"description\": \"BANANAS\",\n      \"amount\": 0.83\n    },\n    {\n      \"description\": \"WHOLE MILK 1GAL\",\n      \"amount\": 3.99\n    },\n    {\n      \"description\": \"SOURDOUGH LOAF\",\n      \"amount\": 5.49\n    },\n    {\n      \"description\": \"EGGS LG DOZ\",\n      \"amount\": 4.29\n    },\n    {\n      \"description\": \"SPINACH 100Z\",\n      \"amount\": 3.49\n    },\n    {\n      \"description\": \"CHEDDAR BLOCK\",\n      \"amount\": 6.79\n    },\n    {\n      \"description\": \"2 x PASTA PENNE\",\n      \"amount\": 3.58\n    },\n    {\n      \"description\": \"TOMATO SAUCE\",\n      \"amount\": 2.99\n    }\n  ],\n  \"discount\": 0.0,\n  \"subtotal\": 31.45,\n  \"tax\": 0.79,\n  \"tip\": 0.0,\n  \"total\": 32.24\n}",
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 3129.6342440182343,
+            "input_tokens": 784,
+            "output_tokens": 296,
+            "prefill_time_ms": 251.1370040010661,
+            "ttft_ms": 259.0109759767074
+          },
+          "objects": null,
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "scout_extract": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r2-grocery-skew scout extract",
+        "ms": 6589,
+        "inTok": 1539,
+        "outTok": 230,
+        "neurons": 55.547545,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": \"2026-05-02\",\n  \"discount\": null,\n  \"items\": [\n    {\"amount\": \"$0.83\", \"description\": \"BANANAS 1.2LB\"},\n    {\"amount\": \"$3.99\", \"description\": \"WHOLE MILK 1GAL\"},\n    {\"amount\": \"$5.49\", \"description\": \"SOURDOUGH LOAF\"},\n    {\"amount\": \"$4.29\", \"description\": \"EGGS LG DOZ\"},\n    {\"amount\": \"$3.49\", \"description\": \"SPINACH 10OZ\"},\n    {\"amount\": \"$6.79\", \"description\": \"CHEDDAR BLOCK\"},\n    {\"amount\": \"$3.58\", \"description\": \"2 x PASTA PENNE\"},\n    {\"amount\": \"$2.99\", \"description\": \"TOMATO SAUCE\"}\n  ],\n  \"merchant\": \"GREENFIELD MARKET\",\n  \"subtotal\": \"$31.45\",\n  \"tax\": \"$0.79\",\n  \"tip\": null,\n  \"total\": \"$32.24\"\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089487,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-e737bd52-5d46-4f85-8322-1278eeb3acae",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": "2026-05-02",
+            "discount": null,
+            "items": [
+              {
+                "amount": "$0.83",
+                "description": "BANANAS 1.2LB"
+              },
+              {
+                "amount": "$3.99",
+                "description": "WHOLE MILK 1GAL"
+              },
+              {
+                "amount": "$5.49",
+                "description": "SOURDOUGH LOAF"
+              },
+              {
+                "amount": "$4.29",
+                "description": "EGGS LG DOZ"
+              },
+              {
+                "amount": "$3.49",
+                "description": "SPINACH 10OZ"
+              },
+              {
+                "amount": "$6.79",
+                "description": "CHEDDAR BLOCK"
+              },
+              {
+                "amount": "$3.58",
+                "description": "2 x PASTA PENNE"
+              },
+              {
+                "amount": "$2.99",
+                "description": "TOMATO SAUCE"
+              }
+            ],
+            "merchant": "GREENFIELD MARKET",
+            "subtotal": "$31.45",
+            "tax": "$0.79",
+            "tip": null,
+            "total": "$32.24"
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1539,
+            "completion_tokens": 230,
+            "total_tokens": 1769,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 55.54818344116211
+          }
+        }
+      },
+      "detect_label_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect label merchant",
+        "ms": 681,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 67.50949399429373,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 294.3512210040353,
+            "ttft_ms": 342.80354500515386
+          },
+          "objects": [
+            {
+              "x_max": 0.71875,
+              "x_min": 0.2890625,
+              "y_max": 0.140625,
+              "y_min": 0.09375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect value merchant",
+        "ms": 646,
+        "inTok": 745,
+        "outTok": 4,
+        "neurons": 20.68181800842285,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 244.46921699563973,
+            "input_tokens": 745,
+            "output_tokens": 4,
+            "prefill_time_ms": 253.98962400504388,
+            "ttft_ms": 262.046238000039
+          },
+          "objects": [
+            {
+              "x_max": 0.740234375,
+              "x_min": 0.291015625,
+              "y_max": 0.15234375,
+              "y_min": 0.09375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew point value merchant",
+        "ms": 302,
+        "inTok": 744,
+        "outTok": 3,
+        "neurons": 20.563636779785156,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 29.46596301626414,
+            "input_tokens": 744,
+            "output_tokens": 3,
+            "prefill_time_ms": 45.31897098058835,
+            "ttft_ms": 50.76360597740859
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.1240234375
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect label date",
+        "ms": 230,
+        "inTok": 736,
+        "outTok": 4,
+        "neurons": 20.436363220214844,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.55563600640744,
+            "input_tokens": 736,
+            "output_tokens": 4,
+            "prefill_time_ms": 31.55668399995193,
+            "ttft_ms": 39.20733300037682
+          },
+          "objects": [
+            {
+              "x_max": 0.600341796875,
+              "x_min": 0.477783203125,
+              "y_max": 0.27734375,
+              "y_min": 0.23828125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect value date",
+        "ms": 223,
+        "inTok": 744,
+        "outTok": 4,
+        "neurons": 20.654544830322266,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 29.706117988098413,
+            "input_tokens": 744,
+            "output_tokens": 4,
+            "prefill_time_ms": 43.36834201239981,
+            "ttft_ms": 59.60298900026828
+          },
+          "objects": [
+            {
+              "x_max": 0.59814453125,
+              "x_min": 0.46435546875,
+              "y_max": 0.27490234375,
+              "y_min": 0.23681640625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew point value date",
+        "ms": 416,
+        "inTok": 743,
+        "outTok": 3,
+        "neurons": 20.53636360168457,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 21.385671017924324,
+            "input_tokens": 743,
+            "output_tokens": 3,
+            "prefill_time_ms": 251.9669939938467,
+            "ttft_ms": 260.14648299315013
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.53125,
+              "y": 0.255859375
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect label subtotal",
+        "ms": 240,
+        "inTok": 738,
+        "outTok": 7,
+        "neurons": 20.76363754272461,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 61.66377698536962,
+            "input_tokens": 738,
+            "output_tokens": 7,
+            "prefill_time_ms": 29.489348002243787,
+            "ttft_ms": 29.968982009449977
+          },
+          "objects": [
+            {
+              "x_max": 0.88671875,
+              "x_min": 0.73828125,
+              "y_max": 0.71484375,
+              "y_min": 0.67578125
+            },
+            {
+              "x_max": 0.89208984375,
+              "x_min": 0.73291015625,
+              "y_max": 0.8037109375,
+              "y_min": 0.7509765625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect value subtotal",
+        "ms": 734,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 66.23486199532636,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 474.5926879986655,
+            "ttft_ms": 514.9919840041548
+          },
+          "objects": [
+            {
+              "x_max": 0.884765625,
+              "x_min": 0.755859375,
+              "y_max": 0.7119140625,
+              "y_min": 0.6787109375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew point value subtotal",
+        "ms": 228,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 28.887340013170615,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 39.65141699882224,
+            "ttft_ms": 53.00692797754891
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.828125,
+              "y": 0.6953125
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect label tax",
+        "ms": 286,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 45.0530490197707,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 78.75478899222799,
+            "ttft_ms": 90.00809898134321
+          },
+          "objects": [
+            {
+              "x_max": 0.90185546875,
+              "x_min": 0.74658203125,
+              "y_max": 0.75634765625,
+              "y_min": 0.72021484375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect value tax",
+        "ms": 232,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.93887900025584,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 37.524606013903394,
+            "ttft_ms": 46.167997003067285
+          },
+          "objects": [
+            {
+              "x_max": 0.904296875,
+              "x_min": 0.775390625,
+              "y_max": 0.755859375,
+              "y_min": 0.720703125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew point value tax",
+        "ms": 178,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.297292998293415,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 24.59295198787004,
+            "ttft_ms": 25.02514497609809
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.859375,
+              "y": 0.73828125
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect label total",
+        "ms": 194,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.581895989598703,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 21.736936003435403,
+            "ttft_ms": 22.2336899896618
+          },
+          "objects": [
+            {
+              "x_max": 0.88037109375,
+              "x_min": 0.71337890625,
+              "y_max": 0.80029296875,
+              "y_min": 0.75439453125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew detect value total",
+        "ms": 259,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.11297300248407,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 36.16658700047992,
+            "ttft_ms": 72.1899819909595
+          },
+          "objects": [
+            {
+              "x_max": 0.90283203125,
+              "x_min": 0.70654296875,
+              "y_max": 0.8037109375,
+              "y_min": 0.7509765625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r2-grocery-skew point value total",
+        "ms": 209,
+        "inTok": 740,
+        "outTok": 5,
+        "neurons": 20.636363983154297,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 40.81273899646476,
+            "input_tokens": 740,
+            "output_tokens": 5,
+            "prefill_time_ms": 26.828131987713277,
+            "ttft_ms": 27.554988977499303
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.796875,
+              "y": 0.77734375
+            },
+            {
+              "x": 0.8515625,
+              "y": 0.77734375
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "scout_boxes": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r2-grocery-skew scout boxes",
+        "ms": 6555,
+        "inTok": 1519,
+        "outTok": 144,
+        "neurons": 48.41181945800781,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": [0.500000, 0.083333, 0.708333, 0.125000],\n  \"merchant\": [0.416667, 0.042000, 0.708333, 0.125000],\n  \"subtotal\": [0.166667, 0.708333, 0.833333, 0.750000],\n  \"tax\": [0.166667, 0.750000, 0.833333, 0.792000],\n  \"total\": [0.166667, 0.792000, 0.833333, 0.833333]\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089613,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-64772686-bcfc-4d06-9395-1b6d7bbe0b40",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": [
+              0.5,
+              0.083333,
+              0.708333,
+              0.125
+            ],
+            "merchant": [
+              0.416667,
+              0.042,
+              0.708333,
+              0.125
+            ],
+            "subtotal": [
+              0.166667,
+              0.708333,
+              0.833333,
+              0.75
+            ],
+            "tax": [
+              0.166667,
+              0.75,
+              0.833333,
+              0.792
+            ],
+            "total": [
+              0.166667,
+              0.792,
+              0.833333,
+              0.833333
+            ]
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1519,
+            "completion_tokens": 144,
+            "total_tokens": 1663,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 48.41181945800781
+          }
+        }
+      }
+    },
+    "r3-restaurant-faded-tip": {
+      "md_query": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip md query",
+        "ms": 2205,
+        "inTok": 784,
+        "outTok": 177,
+        "neurons": 37.47272872924805,
+        "result": {
+          "answer": "{\n  \"merchant\": \"The Copper Kettle\",\n  \"date\": \"Sat Aug 22 2026\",\n  \"items\": [\n    {\n      \"description\": \"2 x Clam Chowder\",\n      \"amount\": 15.0\n    },\n    {\n      \"description\": \"Fish & Chips\",\n      \"amount\": 18.5\n    },\n    {\n      \"description\": \"Lobster Roll\",\n      \"amount\": 26.0\n    },\n    {\n      \"description\": \"2 x Lemonade\",\n      \"amount\": 7.0\n    }\n  ],\n  \"discount\": null,\n  \"subtotal\": 66.5,\n  \"tax\": 3.66,\n  \"tip\": 12.0,\n  \"total\": 82.16\n}",
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 1858.6694029800128,
+            "input_tokens": 784,
+            "output_tokens": 177,
+            "prefill_time_ms": 195.5729190085549,
+            "ttft_ms": 204.30605800356716
+          },
+          "objects": null,
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "scout_extract": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r3-restaurant-faded-tip scout extract",
+        "ms": 4025,
+        "inTok": 1539,
+        "outTok": 143,
+        "neurons": 48.824794,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": \"Sat Aug 22 2026\",\n  \"items\": [\n    {\"amount\": \"$15.00\", \"description\": \"2 x Clam Chowder\"},\n    {\"amount\": \"$18.50\", \"description\": \"Fish & Chips\"},\n    {\"amount\": \"$26.00\", \"description\": \"Lobster Roll\"},\n    {\"amount\": \"$7.00\", \"description\": \"2 x Lemonade\"}\n  ],\n  \"merchant\": \"The Copper Kettle\",\n  \"subtotal\": \"$66.50\",\n  \"tax\": \"$3.66\",\n  \"tip\": \"$12.00\",\n  \"total\": \"$82.16\"\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089494,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-bcea41b5-c7fb-4130-85b1-8cf14549dbb4",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": "Sat Aug 22 2026",
+            "items": [
+              {
+                "amount": "$15.00",
+                "description": "2 x Clam Chowder"
+              },
+              {
+                "amount": "$18.50",
+                "description": "Fish & Chips"
+              },
+              {
+                "amount": "$26.00",
+                "description": "Lobster Roll"
+              },
+              {
+                "amount": "$7.00",
+                "description": "2 x Lemonade"
+              }
+            ],
+            "merchant": "The Copper Kettle",
+            "subtotal": "$66.50",
+            "tax": "$3.66",
+            "tip": "$12.00",
+            "total": "$82.16"
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1539,
+            "completion_tokens": 143,
+            "total_tokens": 1682,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 48.82545471191406
+          }
+        }
+      },
+      "detect_label_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect label merchant",
+        "ms": 466,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 64.0689849969931,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 225.33327800920233,
+            "ttft_ms": 259.48368999524973
+          },
+          "objects": [
+            {
+              "x_max": 0.716796875,
+              "x_min": 0.283203125,
+              "y_max": 0.1641845703125,
+              "y_min": 0.1131591796875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect value merchant",
+        "ms": 371,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 65.57126500410959,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 91.19364700745793,
+            "ttft_ms": 164.79229799006134
+          },
+          "objects": [
+            {
+              "x_max": 0.732421875,
+              "x_min": 0.267578125,
+              "y_max": 0.17236328125,
+              "y_min": 0.11279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip point value merchant",
+        "ms": 712,
+        "inTok": 740,
+        "outTok": 7,
+        "neurons": 20.81818199157715,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 120.23853801656514,
+            "input_tokens": 740,
+            "output_tokens": 7,
+            "prefill_time_ms": 240.39398299646564,
+            "ttft_ms": 441.6687859920785
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.310546875,
+              "y": 0.1474609375
+            },
+            {
+              "x": 0.46875,
+              "y": 0.1416015625
+            },
+            {
+              "x": 0.625,
+              "y": 0.140625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect label date",
+        "ms": 276,
+        "inTok": 736,
+        "outTok": 4,
+        "neurons": 20.436363220214844,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 43.68278998299502,
+            "input_tokens": 736,
+            "output_tokens": 4,
+            "prefill_time_ms": 30.760257999645543,
+            "ttft_ms": 94.5108600135427
+          },
+          "objects": [
+            {
+              "x_max": 0.623046875,
+              "x_min": 0.291015625,
+              "y_max": 0.310546875,
+              "y_min": 0.279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect value date",
+        "ms": 641,
+        "inTok": 744,
+        "outTok": 4,
+        "neurons": 20.654544830322266,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 32.238378014881164,
+            "input_tokens": 744,
+            "output_tokens": 4,
+            "prefill_time_ms": 221.42235399223864,
+            "ttft_ms": 236.7477009829599
+          },
+          "objects": [
+            {
+              "x_max": 0.71875,
+              "x_min": 0.28125,
+              "y_max": 0.31689453125,
+              "y_min": 0.27294921875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip point value date",
+        "ms": 494,
+        "inTok": 743,
+        "outTok": 3,
+        "neurons": 20.53636360168457,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 45.579111989354715,
+            "input_tokens": 743,
+            "output_tokens": 3,
+            "prefill_time_ms": 246.8034439953044,
+            "ttft_ms": 289.49185099918395
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2890625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect label subtotal",
+        "ms": 260,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 62.62918500578962,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 37.63486698153429,
+            "ttft_ms": 59.04049798846245
+          },
+          "objects": [
+            {
+              "x_max": 0.900390625,
+              "x_min": 0.771484375,
+              "y_max": 0.61328125,
+              "y_min": 0.56640625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect value subtotal",
+        "ms": 208,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.457161978119984,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 34.992696018889546,
+            "ttft_ms": 35.60105699580163
+          },
+          "objects": [
+            {
+              "x_max": 0.9111328125,
+              "x_min": 0.7685546875,
+              "y_max": 0.6165771484375,
+              "y_min": 0.5631103515625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip point value subtotal",
+        "ms": 436,
+        "inTok": 740,
+        "outTok": 7,
+        "neurons": 20.81818199157715,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 63.85744601720944,
+            "input_tokens": 740,
+            "output_tokens": 7,
+            "prefill_time_ms": 210.52820998011157,
+            "ttft_ms": 217.37795099033977
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.83984375,
+              "y": 0.5859375
+            },
+            {
+              "x": 0.83984375,
+              "y": 0.62890625
+            },
+            {
+              "x": 0.83984375,
+              "y": 0.6796875
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect label tax",
+        "ms": 198,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.39791400078684,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 28.68543899967335,
+            "ttft_ms": 29.23596400069073
+          },
+          "objects": [
+            {
+              "x_max": 0.93212890625,
+              "x_min": 0.77099609375,
+              "y_max": 0.65283203125,
+              "y_min": 0.61279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect value tax",
+        "ms": 207,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.56471497984603,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 34.930315014207736,
+            "ttft_ms": 35.6105410028249
+          },
+          "objects": [
+            {
+              "x_max": 0.89453125,
+              "x_min": 0.83203125,
+              "y_max": 0.650390625,
+              "y_min": 0.615234375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip point value tax",
+        "ms": 192,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.21741299540736,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 30.89830998214893,
+            "ttft_ms": 31.337741995230317
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.859375,
+              "y": 0.62890625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect label total",
+        "ms": 180,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.416641995543618,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 22.20343699445948,
+            "ttft_ms": 22.645510995062068
+          },
+          "objects": [
+            {
+              "x_max": 0.8994140625,
+              "x_min": 0.7568359375,
+              "y_max": 0.755859375,
+              "y_min": 0.697265625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip detect value total",
+        "ms": 277,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 61.875031009549275,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 44.40555998007767,
+            "ttft_ms": 76.66782499291003
+          },
+          "objects": [
+            {
+              "x_max": 0.89794921875,
+              "x_min": 0.75830078125,
+              "y_max": 0.755859375,
+              "y_min": 0.697265625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r3-restaurant-faded-tip point value total",
+        "ms": 190,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.21444297861308,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 31.449795002117753,
+            "ttft_ms": 31.904599018162116
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.828125,
+              "y": 0.7265625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "scout_boxes": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r3-restaurant-faded-tip scout boxes",
+        "ms": 3928,
+        "inTok": 1519,
+        "outTok": 144,
+        "neurons": 48.41181945800781,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": [0.500000, 0.300000, 0.700000, 0.350000],\n  \"merchant\": [0.500000, 0.100000, 0.700000, 0.150000],\n  \"subtotal\": [0.600000, 0.600000, 0.800000, 0.650000],\n  \"tax\": [0.600000, 0.650000, 0.800000, 0.700000],\n  \"total\": [0.600000, 0.750000, 0.800000, 0.800000]\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089619,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-75635416-7450-4e79-a2d5-3c4bf227688a",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": [
+              0.5,
+              0.3,
+              0.7,
+              0.35
+            ],
+            "merchant": [
+              0.5,
+              0.1,
+              0.7,
+              0.15
+            ],
+            "subtotal": [
+              0.6,
+              0.6,
+              0.8,
+              0.65
+            ],
+            "tax": [
+              0.6,
+              0.65,
+              0.8,
+              0.7
+            ],
+            "total": [
+              0.6,
+              0.75,
+              0.8,
+              0.8
+            ]
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1519,
+            "completion_tokens": 144,
+            "total_tokens": 1663,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 48.41181945800781
+          }
+        }
+      }
+    },
+    "r4-invoice": {
+      "md_query": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice md query",
+        "ms": 2511,
+        "inTok": 785,
+        "outTok": 152,
+        "neurons": 35.227272033691406,
+        "result": {
+          "answer": "{\n  \"merchant\": \"Northgate Print Studio Ltd\",\n  \"date\": \"18 September 2026\",\n  \"items\": [\n    {\n      \"description\": \"A5 flyers, 2,000 copies\",\n      \"amount\": 145.0\n    },\n    {\n      \"description\": \"Business cards, 500\",\n      \"amount\": 70.0\n    },\n    {\n      \"description\": \"Design revision (hourly)\",\n      \"amount\": 105.0\n    }\n  ],\n  \"discount\": null,\n  \"subtotal\": 320.0,\n  \"tax\": 64.0,\n  \"tip\": null,\n  \"total\": 384.0\n}",
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 2091.5048310125712,
+            "input_tokens": 785,
+            "output_tokens": 152,
+            "prefill_time_ms": 196.92528099403717,
+            "ttft_ms": 206.10237499931827
+          },
+          "objects": null,
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "scout_extract": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r4-invoice scout extract",
+        "ms": 4347,
+        "inTok": 2409,
+        "outTok": 141,
+        "neurons": 70.024398,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": \"18 September 2026\",\n  \"discount\": null,\n  \"items\": [\n    {\"amount\": \"£145.00\", \"description\": \"A5 flyers, 2,000 copies\"},\n    {\"amount\": \"£70.00\", \"description\": \"Business cards, 500\"},\n    {\"amount\": \"£105.00\", \"description\": \"Design revision (hourly)\"}\n  ],\n  \"merchant\": \"Northgate Print Studio Ltd\",\n  \"subtotal\": \"£320.00\",\n  \"tax\": \"£64.00\",\n  \"tip\": null,\n  \"total\": \"£384.00\"\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089499,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-0f22ec27-3fbf-43e0-be01-ab82382c61ea",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": "18 September 2026",
+            "discount": null,
+            "items": [
+              {
+                "amount": "£145.00",
+                "description": "A5 flyers, 2,000 copies"
+              },
+              {
+                "amount": "£70.00",
+                "description": "Business cards, 500"
+              },
+              {
+                "amount": "£105.00",
+                "description": "Design revision (hourly)"
+              }
+            ],
+            "merchant": "Northgate Print Studio Ltd",
+            "subtotal": "£320.00",
+            "tax": "£64.00",
+            "tip": null,
+            "total": "£384.00"
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 2409,
+            "completion_tokens": 141,
+            "total_tokens": 2550,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 70.02545166015625
+          }
+        }
+      },
+      "detect_label_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect label merchant",
+        "ms": 231,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.443625000771135,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 29.44861599826254,
+            "ttft_ms": 29.89817998604849
+          },
+          "objects": [
+            {
+              "x_max": 0.44140625,
+              "x_min": 0.0703125,
+              "y_max": 0.171875,
+              "y_min": 0.123046875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect value merchant",
+        "ms": 411,
+        "inTok": 743,
+        "outTok": 4,
+        "neurons": 20.62727165222168,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 32.178742985706776,
+            "input_tokens": 743,
+            "output_tokens": 4,
+            "prefill_time_ms": 200.6406500004232,
+            "ttft_ms": 209.20998899964616
+          },
+          "objects": [
+            {
+              "x_max": 0.44140625,
+              "x_min": 0.05078125,
+              "y_max": 0.17041015625,
+              "y_min": 0.12451171875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice point value merchant",
+        "ms": 215,
+        "inTok": 742,
+        "outTok": 3,
+        "neurons": 20.509092330932617,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.296133996453136,
+            "input_tokens": 742,
+            "output_tokens": 3,
+            "prefill_time_ms": 31.89856800599955,
+            "ttft_ms": 32.28089201729745
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.1484375
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect label date",
+        "ms": 785,
+        "inTok": 736,
+        "outTok": 16,
+        "neurons": 21.527273178100586,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "length",
+          "metrics": {
+            "decode_time_ms": 395.380734000355,
+            "input_tokens": 736,
+            "output_tokens": 16,
+            "prefill_time_ms": 199.20733099570495,
+            "ttft_ms": 207.95953998458572
+          },
+          "objects": [
+            {
+              "x_max": 0.916015625,
+              "x_min": 0.646484375,
+              "y_max": 0.26763916015625,
+              "y_min": 0.24407958984375
+            },
+            {
+              "x_max": 0.9111328125,
+              "x_min": 0.6669921875,
+              "y_max": 0.305908203125,
+              "y_min": 0.287841796875
+            },
+            {
+              "x_max": 0.8759765625,
+              "x_min": 0.6474609375,
+              "y_max": 0.30572509765625,
+              "y_min": 0.28802490234375
+            },
+            {
+              "x_max": 0.87841796875,
+              "x_min": 0.64501953125,
+              "y_max": 0.4022216796875,
+              "y_min": 0.3868408203125
+            },
+            {
+              "x_max": 0.8857421875,
+              "x_min": 0.6376953125,
+              "y_max": 0.4532470703125,
+              "y_min": 0.4373779296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect value date",
+        "ms": 256,
+        "inTok": 742,
+        "outTok": 4,
+        "neurons": 20.600000381469727,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.66429399326444,
+            "input_tokens": 742,
+            "output_tokens": 4,
+            "prefill_time_ms": 39.408156007993966,
+            "ttft_ms": 55.58012198889628
+          },
+          "objects": [
+            {
+              "x_max": 0.9140625,
+              "x_min": 0.7109375,
+              "y_max": 0.272705078125,
+              "y_min": 0.239013671875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice point value date",
+        "ms": 206,
+        "inTok": 741,
+        "outTok": 3,
+        "neurons": 20.48181915283203,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.29642401612364,
+            "input_tokens": 741,
+            "output_tokens": 3,
+            "prefill_time_ms": 25.637170998379588,
+            "ttft_ms": 26.058964984258637
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.890625,
+              "y": 0.255859375
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect label subtotal",
+        "ms": 451,
+        "inTok": 738,
+        "outTok": 7,
+        "neurons": 20.76363754272461,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 61.79128697840497,
+            "input_tokens": 738,
+            "output_tokens": 7,
+            "prefill_time_ms": 26.9544170005247,
+            "ttft_ms": 41.47022700635716
+          },
+          "objects": [
+            {
+              "x_max": 0.909912109375,
+              "x_min": 0.840087890625,
+              "y_max": 0.7181396484375,
+              "y_min": 0.6959228515625
+            },
+            {
+              "x_max": 0.908447265625,
+              "x_min": 0.841552734375,
+              "y_max": 0.68328857421875,
+              "y_min": 0.66046142578125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect value subtotal",
+        "ms": 253,
+        "inTok": 739,
+        "outTok": 7,
+        "neurons": 20.790908813476562,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 61.66744799702428,
+            "input_tokens": 739,
+            "output_tokens": 7,
+            "prefill_time_ms": 22.00920900213532,
+            "ttft_ms": 22.416193009121343
+          },
+          "objects": [
+            {
+              "x_max": 0.9140625,
+              "x_min": 0.8203125,
+              "y_max": 0.679443359375,
+              "y_min": 0.648681640625
+            },
+            {
+              "x_max": 0.909423828125,
+              "x_min": 0.824951171875,
+              "y_max": 0.7183837890625,
+              "y_min": 0.6878662109375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice point value subtotal",
+        "ms": 203,
+        "inTok": 738,
+        "outTok": 3,
+        "neurons": 20.400001525878906,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.35946398973465,
+            "input_tokens": 738,
+            "output_tokens": 3,
+            "prefill_time_ms": 22.37263301503845,
+            "ttft_ms": 22.839406999992207
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.859375,
+              "y": 0.6640625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect label tax",
+        "ms": 648,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 318.6998320161365,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 165.83364899270236,
+            "ttft_ms": 166.5585659793578
+          },
+          "objects": [
+            {
+              "x_max": 0.909912109375,
+              "x_min": 0.840087890625,
+              "y_max": 0.71954345703125,
+              "y_min": 0.69451904296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect value tax",
+        "ms": 295,
+        "inTok": 739,
+        "outTok": 4,
+        "neurons": 20.51818084716797,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 63.07662700419314,
+            "input_tokens": 739,
+            "output_tokens": 4,
+            "prefill_time_ms": 41.88309999881312,
+            "ttft_ms": 66.65107098524459
+          },
+          "objects": [
+            {
+              "x_max": 0.91259765625,
+              "x_min": 0.82177734375,
+              "y_max": 0.7222900390625,
+              "y_min": 0.6917724609375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice point value tax",
+        "ms": 277,
+        "inTok": 738,
+        "outTok": 3,
+        "neurons": 20.400001525878906,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 43.26959999161773,
+            "input_tokens": 738,
+            "output_tokens": 3,
+            "prefill_time_ms": 48.445945023559034,
+            "ttft_ms": 63.09598599909805
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.87109375,
+              "y": 0.703125
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect label total",
+        "ms": 346,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 59.98006399022415,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 44.65599000104703,
+            "ttft_ms": 77.18196499627084
+          },
+          "objects": [
+            {
+              "x_max": 0.90625,
+              "x_min": 0.8515625,
+              "y_max": 0.76904296875,
+              "y_min": 0.72314453125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice detect value total",
+        "ms": 211,
+        "inTok": 739,
+        "outTok": 4,
+        "neurons": 20.51818084716797,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.370664986548945,
+            "input_tokens": 739,
+            "output_tokens": 4,
+            "prefill_time_ms": 28.78449001582339,
+            "ttft_ms": 29.34518500114791
+          },
+          "objects": [
+            {
+              "x_max": 0.914794921875,
+              "x_min": 0.819580078125,
+              "y_max": 0.7763671875,
+              "y_min": 0.7236328125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r4-invoice point value total",
+        "ms": 853,
+        "inTok": 738,
+        "outTok": 3,
+        "neurons": 20.400001525878906,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 21.21685299789533,
+            "input_tokens": 738,
+            "output_tokens": 3,
+            "prefill_time_ms": 200.7692480001424,
+            "ttft_ms": 214.49647800181992
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.859375,
+              "y": 0.75
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "scout_boxes": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r4-invoice scout boxes",
+        "ms": 3706,
+        "inTok": 2389,
+        "outTok": 117,
+        "neurons": 67.68000030517578,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\"date\": [0.758, 0.227, 0.916, 0.260], \"merchant\": [0.113, 0.142, 0.452, 0.260], \"subtotal\": [0.610, 0.670, 0.841, 0.703], \"tax\": [0.610, 0.706, 0.841, 0.739], \"total\": [0.610, 0.742, 0.841, 0.776]}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089623,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-423bbaea-aa47-4d53-a7f5-54c7eb42bb2e",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": [
+              0.758,
+              0.227,
+              0.916,
+              0.26
+            ],
+            "merchant": [
+              0.113,
+              0.142,
+              0.452,
+              0.26
+            ],
+            "subtotal": [
+              0.61,
+              0.67,
+              0.841,
+              0.703
+            ],
+            "tax": [
+              0.61,
+              0.706,
+              0.841,
+              0.739
+            ],
+            "total": [
+              0.61,
+              0.742,
+              0.841,
+              0.776
+            ]
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 2389,
+            "completion_tokens": 117,
+            "total_tokens": 2506,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 67.68000030517578
+          }
+        }
+      }
+    },
+    "r5-total-mismatch": {
+      "md_query": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch md query",
+        "ms": 1856,
+        "inTok": 784,
+        "outTok": 163,
+        "neurons": 36.20000076293945,
+        "result": {
+          "answer": "{\n  \"merchant\": \"Pinecrest Hardware\",\n  \"date\": \"11/03/26\",\n  \"items\": [\n    {\n      \"description\": \"Wood Screws 1-5/8in\",\n      \"amount\": 8.97\n    },\n    {\n      \"description\": \"2 x Painter's Tape\",\n      \"amount\": 11.98\n    },\n    {\n      \"description\": \"Sandpaper Pack\",\n      \"amount\": 6.49\n    }\n  ],\n  \"discount\": -2.0,\n  \"subtotal\": 25.44,\n  \"tax\": 1.65,\n  \"tip\": 1.65,\n  \"total\": 28.09\n}",
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 1708.089835010469,
+            "input_tokens": 784,
+            "output_tokens": 163,
+            "prefill_time_ms": 12.82468598219566,
+            "ttft_ms": 13.272240990772843
+          },
+          "objects": null,
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "scout_extract": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r5-total-mismatch scout extract",
+        "ms": 4463,
+        "inTok": 1539,
+        "outTok": 126,
+        "neurons": 47.511153,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\n  \"date\": \"11/03/26\",\n  \"items\": [\n    {\"amount\": \"$8.97\", \"description\": \"Wood Screws 1-5/8in\"},\n    {\"amount\": \"$11.98\", \"description\": \"2 x Painter's Tape\"},\n    {\"amount\": \"$6.49\", \"description\": \"Sandpaper Pack\"}\n  ],\n  \"merchant\": \"Pinecrest Hardware\",\n  \"subtotal\": \"$25.44\",\n  \"tax\": \"$1.65\",\n  \"tip\": null,\n  \"total\": \"$28.09\"\n}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089503,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-57a5fef4-1af3-4113-83ba-e580ad473460",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": "11/03/26",
+            "items": [
+              {
+                "amount": "$8.97",
+                "description": "Wood Screws 1-5/8in"
+              },
+              {
+                "amount": "$11.98",
+                "description": "2 x Painter's Tape"
+              },
+              {
+                "amount": "$6.49",
+                "description": "Sandpaper Pack"
+              }
+            ],
+            "merchant": "Pinecrest Hardware",
+            "subtotal": "$25.44",
+            "tax": "$1.65",
+            "tip": null,
+            "total": "$28.09"
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1539,
+            "completion_tokens": 126,
+            "total_tokens": 1665,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 47.511817932128906
+          }
+        }
+      },
+      "detect_label_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect label merchant",
+        "ms": 194,
+        "inTok": 738,
+        "outTok": 4,
+        "neurons": 20.490909576416016,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.5672760005109,
+            "input_tokens": 738,
+            "output_tokens": 4,
+            "prefill_time_ms": 29.168173990910873,
+            "ttft_ms": 29.58731699618511
+          },
+          "objects": [
+            {
+              "x_max": 0.7451171875,
+              "x_min": 0.2548828125,
+              "y_max": 0.17724609375,
+              "y_min": 0.11767578125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect value merchant",
+        "ms": 373,
+        "inTok": 744,
+        "outTok": 4,
+        "neurons": 20.654544830322266,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 32.13010000763461,
+            "input_tokens": 744,
+            "output_tokens": 4,
+            "prefill_time_ms": 196.1570729908999,
+            "ttft_ms": 203.3826489932835
+          },
+          "objects": [
+            {
+              "x_max": 0.724609375,
+              "x_min": 0.275390625,
+              "y_max": 0.17724609375,
+              "y_min": 0.11767578125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_merchant": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch point value merchant",
+        "ms": 583,
+        "inTok": 743,
+        "outTok": 5,
+        "neurons": 20.718181610107422,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 90.07253099116495,
+            "input_tokens": 743,
+            "output_tokens": 5,
+            "prefill_time_ms": 244.09229701268487,
+            "ttft_ms": 297.0006860268768
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.427734375,
+              "y": 0.140625
+            },
+            {
+              "x": 0.6171875,
+              "y": 0.1455078125
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect label date",
+        "ms": 216,
+        "inTok": 736,
+        "outTok": 4,
+        "neurons": 20.436363220214844,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 44.77445498923771,
+            "input_tokens": 736,
+            "output_tokens": 4,
+            "prefill_time_ms": 28.668939019553363,
+            "ttft_ms": 39.31372502120212
+          },
+          "objects": [
+            {
+              "x_max": 0.5751953125,
+              "x_min": 0.4326171875,
+              "y_max": 0.337890625,
+              "y_min": 0.283203125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect value date",
+        "ms": 237,
+        "inTok": 743,
+        "outTok": 4,
+        "neurons": 20.62727165222168,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 45.20179799874313,
+            "input_tokens": 743,
+            "output_tokens": 4,
+            "prefill_time_ms": 34.53774200170301,
+            "ttft_ms": 47.93357299058698
+          },
+          "objects": [
+            {
+              "x_max": 0.6044921875,
+              "x_min": 0.4267578125,
+              "y_max": 0.333984375,
+              "y_min": 0.287109375
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_date": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch point value date",
+        "ms": 189,
+        "inTok": 742,
+        "outTok": 3,
+        "neurons": 20.509092330932617,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.192101976135746,
+            "input_tokens": 742,
+            "output_tokens": 3,
+            "prefill_time_ms": 32.67972500179894,
+            "ttft_ms": 33.09995902236551
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.30859375
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect label subtotal",
+        "ms": 219,
+        "inTok": 738,
+        "outTok": 7,
+        "neurons": 20.76363754272461,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 61.739617987768725,
+            "input_tokens": 738,
+            "output_tokens": 7,
+            "prefill_time_ms": 23.448101012036204,
+            "ttft_ms": 23.866785020800307
+          },
+          "objects": [
+            {
+              "x_max": 0.853515625,
+              "x_min": 0.755859375,
+              "y_max": 0.60546875,
+              "y_min": 0.55859375
+            },
+            {
+              "x_max": 0.885986328125,
+              "x_min": 0.770263671875,
+              "y_max": 0.65283203125,
+              "y_min": 0.61279296875
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect value subtotal",
+        "ms": 199,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.53834600723349,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 26.025564991869032,
+            "ttft_ms": 26.491219003219157
+          },
+          "objects": [
+            {
+              "x_max": 0.890625,
+              "x_min": 0.765625,
+              "y_max": 0.65234375,
+              "y_min": 0.61328125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_subtotal": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch point value subtotal",
+        "ms": 485,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 43.03107401938178,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 238.2737579755485,
+            "ttft_ms": 300.886143988464
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.828125,
+              "y": 0.62890625
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect label tax",
+        "ms": 385,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 32.279203995130956,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 208.6972869874444,
+            "ttft_ms": 217.73351001320407
+          },
+          "objects": [
+            {
+              "x_max": 0.890625,
+              "x_min": 0.765625,
+              "y_max": 0.6953125,
+              "y_min": 0.65625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect value tax",
+        "ms": 194,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.480966001050547,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 28.598687989870086,
+            "ttft_ms": 29.06372200231999
+          },
+          "objects": [
+            {
+              "x_max": 0.89111328125,
+              "x_min": 0.82763671875,
+              "y_max": 0.6953125,
+              "y_min": 0.65625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_tax": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch point value tax",
+        "ms": 185,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.162402011919767,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 25.524740980472416,
+            "ttft_ms": 26.07787598390132
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.859375,
+              "y": 0.671875
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "detect_label_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect label total",
+        "ms": 190,
+        "inTok": 737,
+        "outTok": 4,
+        "neurons": 20.46363639831543,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 30.6182169879321,
+            "input_tokens": 737,
+            "output_tokens": 4,
+            "prefill_time_ms": 21.35306302807294,
+            "ttft_ms": 21.83447702554986
+          },
+          "objects": [
+            {
+              "x_max": 0.89111328125,
+              "x_min": 0.73388671875,
+              "y_max": 0.7529296875,
+              "y_min": 0.7001953125
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "detect_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch detect value total",
+        "ms": 344,
+        "inTok": 741,
+        "outTok": 4,
+        "neurons": 20.57272720336914,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 62.45529500301927,
+            "input_tokens": 741,
+            "output_tokens": 4,
+            "prefill_time_ms": 49.62696501752362,
+            "ttft_ms": 82.70177801023237
+          },
+          "objects": [
+            {
+              "x_max": 0.89208984375,
+              "x_min": 0.73291015625,
+              "y_max": 0.755859375,
+              "y_min": 0.697265625
+            }
+          ],
+          "points": null,
+          "reasoning": null
+        }
+      },
+      "point_value_total": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch point value total",
+        "ms": 178,
+        "inTok": 740,
+        "outTok": 3,
+        "neurons": 20.454545974731445,
+        "result": {
+          "answer": null,
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 20.211333001498133,
+            "input_tokens": 740,
+            "output_tokens": 3,
+            "prefill_time_ms": 24.733644007937983,
+            "ttft_ms": 25.118536985246465
+          },
+          "objects": null,
+          "points": [
+            {
+              "x": 0.8125,
+              "y": 0.73046875
+            }
+          ],
+          "reasoning": null
+        }
+      },
+      "scout_boxes": {
+        "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+        "label": "r5-total-mismatch scout boxes",
+        "ms": 2916,
+        "inTok": 1519,
+        "outTok": 137,
+        "neurons": 47.87091064453125,
+        "result": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "logprobs": null,
+              "message": {
+                "annotations": null,
+                "audio": null,
+                "content": "{\"date\": [0.5000, 0.3000, 0.6000, 0.3500], \"merchant\": [0.5000, 0.1500, 0.7000, 0.2000], \"subtotal\": [0.7000, 0.6000, 0.8000, 0.6500], \"tax\": [0.7000, 0.6500, 0.8000, 0.7000], \"total\": [0.7000, 0.7000, 0.8000, 0.7500]}",
+                "function_call": null,
+                "reasoning": null,
+                "refusal": null,
+                "role": "assistant"
+              },
+              "routed_experts": null,
+              "stop_reason": null,
+              "token_ids": null
+            }
+          ],
+          "created": 1797089627,
+          "ec_transfer_params": null,
+          "id": "chatcmpl-c81465de-b508-49a5-a3f9-b2c856fbc79b",
+          "kv_transfer_params": null,
+          "metrics": null,
+          "model": "@cf/meta/llama-4-scout-17b-16e-instruct",
+          "object": "chat.completion",
+          "prompt_logprobs": null,
+          "prompt_text": null,
+          "prompt_token_ids": null,
+          "response": {
+            "date": [
+              0.5,
+              0.3,
+              0.6,
+              0.35
+            ],
+            "merchant": [
+              0.5,
+              0.15,
+              0.7,
+              0.2
+            ],
+            "subtotal": [
+              0.7,
+              0.6,
+              0.8,
+              0.65
+            ],
+            "tax": [
+              0.7,
+              0.65,
+              0.8,
+              0.7
+            ],
+            "total": [
+              0.7,
+              0.7,
+              0.8,
+              0.75
+            ]
+          },
+          "service_tier": null,
+          "tool_calls": [],
+          "usage": {
+            "prompt_tokens": 1519,
+            "completion_tokens": 137,
+            "total_tokens": 1656,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "neurons": 47.87091064453125
+          }
+        }
+      },
+      "md_query_reasoning": {
+        "model": "@cf/moondream/moondream3.1-9B-A2B",
+        "label": "r5-total-mismatch md query (reasoning on)",
+        "ms": 3920,
+        "inTok": 784,
+        "outTok": 184,
+        "neurons": 38.109092712402344,
+        "result": {
+          "answer": "{\n  \"merchant\": \"Pinecrest Hardware\",\n  \"date\": \"11/03/26\",\n  \"items\": [\n    {\n      \"description\": \"Wood Screws 1-5/8in\",\n      \"amount\": 8.97\n    },\n    {\n      \"description\": \"2 x Painter's Tape\",\n      \"amount\": 11.98\n    },\n    {\n      \"description\": \"Sandpaper Pack\",\n      \"amount\": 6.49\n    }\n  ],\n  \"discount\": -2.0,\n  \"subtotal\": 25.44,\n  \"tax\": 1.65,\n  \"tip\": 0.0,\n  \"total\": 28.09\n}",
+          "caption": null,
+          "finish_reason": "stop",
+          "metrics": {
+            "decode_time_ms": 3546.7142519773915,
+            "input_tokens": 784,
+            "output_tokens": 184,
+            "prefill_time_ms": 106.78952402668074,
+            "ttft_ms": 234.61545901955105
+          },
+          "objects": null,
+          "points": null,
+          "reasoning": {
+            "grounding": [],
+            "text": "Okay, need to carefully copy each item and its price. Dates are tricky - I need to remember the format."
+          }
+        }
+      }
+    }
+  }
+}
